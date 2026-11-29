@@ -2899,6 +2899,10 @@ Object.assign(messages, {
     "en": "Numbers and dates",
     "zh-TW": "數字與日期"
   },
+  "数字、日期与天气": {
+    "en": "Numbers, dates and weather",
+    "zh-TW": "數字、日期與天氣"
+  },
   "四季与天气": {
     "en": "Seasons and weather",
     "zh-TW": "四季與天氣"

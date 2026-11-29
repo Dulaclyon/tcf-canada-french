@@ -1808,8 +1808,8 @@
   {
     "id": "lesson-05",
     "lesson": 5,
-    "title": "数字与日期",
-    "file": "leçon 5/Central Topic(4).pdf",
+    "title": "数字、日期与天气",
+    "file": "leçon 4/Central Topic.pdf",
     "pages": [
       {
         "page": 1,
@@ -1871,7 +1871,7 @@
         "sourceUrl": "https://www.laits.utexas.edu/tex/gr/index.html?viewClass=Print",
         "sourceName": "Tex’s French Grammar · University of Texas",
         "status": "新增教学补充，非原课件；未经独立教师复核",
-        "anchor": "数字"
+        "anchor": "日期与星期"
       },
       {
         "id": "lesson-05-supp-03",
@@ -2166,6 +2166,125 @@
         "id": "lesson-05-practice-expanded-11",
         "level": "A2",
         "pitfall": "表达当天日期用 le + 日 + 月。",
+        "accentSensitive": true
+      },
+      {
+        "id": "central-topic-practice-weekday",
+        "type": "choice",
+        "level": "A1",
+        "prompt": "Quel jour sommes-nous aujourd’hui ?（今天是星期四。）",
+        "options": [
+          "Nous sommes jeudi.",
+          "Nous sommes vendredi.",
+          "Nous sommes en juin."
+        ],
+        "answers": [
+          "Nous sommes jeudi."
+        ],
+        "explanation": "jeudi 是星期四。",
+        "pitfall": "Quelle date 问日期，Quel jour 可以问星期几。",
+        "accentSensitive": true
+      },
+      {
+        "id": "central-topic-practice-date",
+        "type": "choice",
+        "level": "A1",
+        "prompt": "Nous sommes le ___ juillet.（今天是 7 月 14 日。）",
+        "options": [
+          "quatorzième",
+          "quatorze",
+          "premier"
+        ],
+        "answers": [
+          "quatorze"
+        ],
+        "explanation": "每月 14 日使用基数词 quatorze。",
+        "pitfall": "每月第一天用 premier，其余日期一般用基数词。",
+        "accentSensitive": true
+      },
+      {
+        "id": "central-topic-practice-month",
+        "type": "choice",
+        "level": "A1",
+        "prompt": "le premier avril 指哪一天？",
+        "options": [
+          "10 月 1 日",
+          "4 月 1 日",
+          "8 月 1 日"
+        ],
+        "answers": [
+          "4 月 1 日"
+        ],
+        "explanation": "avril 是四月，le premier 表示当月第一天。",
+        "pitfall": "août 是八月，octobre 是十月。",
+        "accentSensitive": true
+      },
+      {
+        "id": "central-topic-practice-weather-question",
+        "type": "choice",
+        "level": "A1",
+        "prompt": "问「天气怎么样？」时，哪句合适？",
+        "options": [
+          "Quelle heure est-il ?",
+          "Quelle date sommes-nous ?",
+          "Quel temps fait-il ?"
+        ],
+        "answers": [
+          "Quel temps fait-il ?"
+        ],
+        "explanation": "Quel temps fait-il ? 用来询问天气。",
+        "pitfall": "heure 是钟点，date 是日期。",
+        "accentSensitive": true
+      },
+      {
+        "id": "central-topic-practice-weather-wind",
+        "type": "choice",
+        "level": "A1",
+        "prompt": "Il fait beau, mais il ___ du vent.",
+        "options": [
+          "fait",
+          "y a",
+          "est"
+        ],
+        "answers": [
+          "y a"
+        ],
+        "explanation": "Il y a du vent 表示有风。",
+        "pitfall": "vent 是名词，在这里与 il y a 搭配。",
+        "accentSensitive": true
+      },
+      {
+        "id": "central-topic-practice-weather-snow",
+        "type": "choice",
+        "level": "A1",
+        "prompt": "哪一句表示「天气很冷，而且在下雪」？",
+        "options": [
+          "Il fait froid et il pleut.",
+          "Il fait froid et il neige.",
+          "Il fait froid et il fait neige."
+        ],
+        "answers": [
+          "Il fait froid et il neige."
+        ],
+        "explanation": "Il fait froid 表示天冷，il neige 表示在下雪。",
+        "pitfall": "neige 在此是动词 neiger 的变位，直接跟在 il 后面。",
+        "accentSensitive": true
+      },
+      {
+        "id": "central-topic-practice-pronunciation",
+        "type": "choice",
+        "level": "A1",
+        "prompt": "la formation 的词尾 -tion 通常怎么读？",
+        "options": [
+          "/tʃɔ̃/",
+          "/ti.on/",
+          "/sjɔ̃/"
+        ],
+        "answers": [
+          "/sjɔ̃/"
+        ],
+        "explanation": "formation 的词尾读 /sjɔ̃/，与 nation、conversation 的词尾相同。",
+        "pitfall": "formation 词尾的 on 是鼻化元音 /ɔ̃/。",
         "accentSensitive": true
       }
     ]

@@ -5,7 +5,7 @@
 - 第 2 课：leçon 2/Leçon 2(1).pdf；1891 个非空白字符
 - 第 3 课：leçon 3/Leçon trois(1).pdf；2080 个非空白字符
 - 第 4 课：leçon 4/Leçon quatre(4).pdf；1645 个非空白字符
-- 第 5 课：leçon 5/Central Topic(4).pdf；1589 个非空白字符
+- 第 4 课（网站）：leçon 4/Central Topic.pdf；1589 个非空白字符
 - 第 6 课：leçon 6/Les quatre saisons 四季(3).pdf；3382 个非空白字符
 - 第 7 课：leçon 7/Leçon sept.pdf；3035 个非空白字符
 - 第 8 课：leçon 8/代动词(1).pdf；2795 个非空白字符
@@ -26,3 +26,5 @@
 - 第 24 课：leçon 24/虚拟语态.pdf；2374 个非空白字符
 
 原音频、图片、视频共 42 个文件，尚未接入。现有200道练习为新编；尚未完成每单元约25题。
+
+2026-11-28：网站第四课采用 leçon 4/Central Topic.pdf，标题更新为「数字、日期与天气」。核对全部 1589 个非空白字符一致；保留 lesson-05 及原 12 道练习 ID，追加 7 道星期、日期、月份、天气与发音练习。全站仍为 27 课，学生记录与授权不变。
