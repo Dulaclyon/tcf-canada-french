@@ -7,9 +7,9 @@ import {translate as t,registerCourseTranslations} from './i18n.js';
 import {mountWritingSubmission,mountFrenchCharacters} from './writing-submission.js';
 import {renderWritingProgress,writingStatus} from './writing-progress.js';
 import {routeSection} from './section-access.js';
-import {originalLessonAudio} from './human-audio.js?v=2';
+import {originalLessonAudio} from './human-audio.js?v=3';
 import {storage as studentStorage, account} from './student-storage.js';
-if(account.permissions.basics){const {courseTranslations}=await import('./course-translations.js?v=1');registerCourseTranslations(courseTranslations);}
+if(account.permissions.basics){const {courseTranslations}=await import('./course-translations.js?v=2');registerCourseTranslations(courseTranslations);}
 const {renderCulture}=account.permissions.basics?await import('./culture-reader.js'):{renderCulture:()=>''};
 const {renderTransition}=account.permissions.transition?await import('./transition-to-prep.js'):{renderTransition:()=>''};
 const {renderSeparatedLessonRecap}=account.permissions.basics?await import('./lesson-recaps.js?v=1'):{renderSeparatedLessonRecap:()=>''};
@@ -17,7 +17,7 @@ const {renderWeatherLesson}=account.permissions.basics?await import('./weather-l
 const {renderPossessiveRecap}=account.permissions.basics?await import('./possessive-recap.js?v=1'):{renderPossessiveRecap:()=>''};
 const {combineBasicVerbs,renderBasicVerbs,renderTimeExpressions,renderModalVerbs,renderTimeQuestions,renderPlacePrepositions,visibleLessonTopics}=account.permissions.basics?await import('./basic-verbs.js?v=3'):{combineBasicVerbs:()=>[],renderBasicVerbs:()=>'',renderTimeExpressions:()=>'',renderModalVerbs:()=>'',renderTimeQuestions:()=>'',renderPlacePrepositions:()=>'',visibleLessonTopics:()=>[]};
 import {renderBank} from './bank.js?v=4';
-import {buildLessonFlow,consolidatePronunciationTopics} from './lesson-flow.js?v=24';
+import {buildLessonFlow,consolidatePronunciationTopics} from './lesson-flow.js?v=25';
 const {renderGrammar,renderArticle,renderPronunciation,pronunciationExamplesAudio}=account.permissions.basics?await import('./grammar-layout.js?v=48'):{renderGrammar:()=>'',renderArticle:()=>'',renderPronunciation:()=>'',pronunciationExamplesAudio:()=>''};
 const KEY='french-learning-v1';
 const fresh=()=>({version:1,completed:[],favorites:[],attempts:[],oralRecords:[],drafts:{},history:[]});
@@ -193,7 +193,7 @@ function lessonReadingHTML(readings, originalAudio='', lesson) {
   const passages = readings.map(reading => {
     const audio = originalLessonAudio(lesson, reading.title);
     return `<article class="lesson-passage"${audio || originalAudio ? ' data-original-audio' : ''}>
-      ${audio}<div class="courseware-text" lang="fr">${renderArticle(reading.text)}</div>${reading.glossary?.length ? `<section class="article-notes"><h3>词汇解释</h3><dl class="lesson-vocabulary">${reading.glossary.map(item=>`<div><dt lang="fr">${esc(item.fr)}</dt><dd lang="zh-CN">${esc(item.zh)}</dd></div>`).join('')}</dl></section>` : ''}</article>`;
+      ${audio}${reading.sentencePairs?.length?`<div class="beginner-reading"><h3 data-ui-label>零基础入门短文</h3>${reading.sentencePairs.map(pair=>`<div class="beginner-reading-line"><p class="article-paragraph" lang="fr">${esc(pair.fr)}</p><p class="grammar-translation" lang="zh-CN">${esc(pair.zh)}</p></div>`).join('')}</div>`:`<div class="courseware-text" lang="fr">${renderArticle(reading.text)}</div>`}${reading.glossary?.length ? `<section class="article-notes"><h3>词汇解释</h3><dl class="lesson-vocabulary">${reading.glossary.map(item=>`<div><dt lang="fr">${esc(item.fr)}</dt><dd lang="zh-CN">${esc(item.zh)}</dd></div>`).join('')}</dl></section>` : ''}</article>`;
   }).join('');
   return `<section class="lesson-stage" id="lesson-reading"><h2>课文</h2>${originalAudio}${passages}</section>`;
 }
@@ -286,7 +286,7 @@ async function route(){const version=++routeVersion;stopReading();clearInterval(
 main.addEventListener('click',e=>{const b=e.target.closest('[data-action]');if(!b)return;const id=b.dataset.id,action=b.dataset.action;if(action==='favorite'){state.favorites=state.favorites.includes(id)?state.favorites.filter(x=>x!==id):[...state.favorites,id];if(save()){b.textContent=state.favorites.includes(id)?'取消收藏':'☆ 收藏';toast(state.favorites.includes(id)?'已加入收藏':'已取消收藏')}}else if(action==='complete'){state.completed=state.completed.includes(id)?state.completed.filter(x=>x!==id):[...state.completed,id];save();course(id)}else if(action==='answer'){const ex=allExercises().find(x=>x.id===id),box=b.closest('.exercise'),answer=box.querySelector('input[type=radio]:checked')?.value??box.querySelector('input[type=text]')?.value??'';if(!answer.trim())return toast('请先选择或填写答案。');const open=/情境|表达转换|开放|translation|scenario|short/i.test(ex.type)&&!ex.options?.length;const accepted=arr(ex.answers);const correct=accepted.some(a=>normalize(answer,ex.accentSensitive!==false)===normalize(String(a),ex.accentSensitive!==false));if(open&&!correct){state.drafts['exercise:'+ex.id]={text:answer,at:new Date().toISOString()};save();box.querySelector('.result').innerHTML=openExerciseFeedback(ex);return}recordAnswer(ex,correct,answer);box.querySelector('.result').innerHTML=exerciseFeedback(ex,{correct,answer});}else if(action==='selfpass'||action==='selfretry'){const ex=allExercises().find(x=>x.id===id);recordAnswer(ex,action==='selfpass',b.closest('.exercise').querySelector('input[type=text]')?.value||'');b.closest('.result').innerHTML='<div class="feedback">自评结果已保存。'+link(lessonRoute(ex.course.id),'回顾对应语法 →','text-link')+'</div>';}});
 function recordAnswer(ex,correct,answer){delete state.drafts['exercise:'+ex.id];state.attempts.push({id:ex.id,courseId:ex.course.id,correct,answer,at:new Date().toISOString()});save()}
 window.addEventListener('hashchange',route);
-try{const result=await Promise.all([fetch('./src/data/courses.json'),fetch('./src/data/exam.json?v=8'),fetch('./src/data/materials.json?v=34')]);if(result.some(r=>!r.ok))throw Error('内容文件加载失败');[courses,exam,materials]=await Promise.all(result.map(r=>r.json()));if(!Array.isArray(courses))throw Error('课程格式错误');route();if(false&&'serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js').then(reg=>{reg.addEventListener('updatefound',()=>{const w=reg.installing;w?.addEventListener('statechange',()=>{if(w.state==='installed'&&navigator.serviceWorker.controller)toast('发现新版本，关闭所有本应用窗口后重新打开即可更新。')})})}).catch(err=>console.warn('离线功能不可用',err));}catch(err){console.error(err);empty('学习内容未能载入','请检查网络并刷新。离线使用需先在线打开一次。');}
+try{const result=await Promise.all([fetch('./src/data/courses.json'),fetch('./src/data/exam.json?v=8'),fetch('./src/data/materials.json?v=35')]);if(result.some(r=>!r.ok))throw Error('内容文件加载失败');[courses,exam,materials]=await Promise.all(result.map(r=>r.json()));if(!Array.isArray(courses))throw Error('课程格式错误');route();if(false&&'serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js').then(reg=>{reg.addEventListener('updatefound',()=>{const w=reg.installing;w?.addEventListener('statechange',()=>{if(w.state==='installed'&&navigator.serviceWorker.controller)toast('发现新版本，关闭所有本应用窗口后重新打开即可更新。')})})}).catch(err=>console.warn('离线功能不可用',err));}catch(err){console.error(err);empty('学习内容未能载入','请检查网络并刷新。离线使用需先在线打开一次。');}
 export {normalize,wordCount,valid};
 
 document.addEventListener('play',event=>{if(event.target.matches?.('audio[data-phonics-audio], .lesson-original-audio audio')){if(activeReadingButton){clearTimeout(readingTimer);readingGeneration++;window.speechSynthesis.cancel();activeReadingButton.textContent='合成朗读';activeReadingButton=undefined;}document.querySelectorAll('audio').forEach(audio=>{if(audio!==event.target)audio.pause();});}},true);

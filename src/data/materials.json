@@ -835,8 +835,8 @@
     "pages": [
       {
         "page": 1,
-        "characters": 561,
-        "textSha256": "2227ee4172d51a5ecf9c36dadf14b4910b08a45bd8a211b0f84f538fa245fe57",
+        "characters": 559,
+        "textSha256": "ba71c36b522d9b5fda216b5fe59f3fc7e3f4e20df284130e2a3dc1e1f6dca855",
         "sections": [
           {
             "title": "phonics",
@@ -844,19 +844,73 @@
           },
           {
             "title": "短文",
-            "text": "短文\nCet été, mes amis vont chez une amie. Nous prenons le thé, puis nous jouons dans le jardin. Vous pouvez venir avec nous. Le soleil est doux et chacun profite de la journée.",
+            "text": "短文\nJe suis Paul.\nJe suis étudiant.\nTu es Marie.\nTu es étudiante.\nNous sommes amis.\nC’est mon livre.\nC’est ma valise.\nJe fais mon lit.\nJe fais mes devoirs.\nJe fais ma valise.",
             "glossary": [
               {
-                "fr": "cet été",
-                "zh": "今年夏天"
+                "fr": "un étudiant / une étudiante",
+                "zh": "男学生／女学生"
               },
               {
-                "fr": "chez une amie",
-                "zh": "在一位女性朋友家"
+                "fr": "un ami / une amie",
+                "zh": "男性朋友／女性朋友"
               },
               {
-                "fr": "profiter de",
-                "zh": "享受、充分利用"
+                "fr": "mon livre",
+                "zh": "我的书"
+              },
+              {
+                "fr": "ma valise",
+                "zh": "我的行李箱"
+              },
+              {
+                "fr": "faire son lit",
+                "zh": "整理自己的床铺"
+              },
+              {
+                "fr": "faire ses devoirs",
+                "zh": "做自己的作业"
+              }
+            ],
+            "sentencePairs": [
+              {
+                "fr": "Je suis Paul.",
+                "zh": "我是保罗。"
+              },
+              {
+                "fr": "Je suis étudiant.",
+                "zh": "我是学生。"
+              },
+              {
+                "fr": "Tu es Marie.",
+                "zh": "你是玛丽。"
+              },
+              {
+                "fr": "Tu es étudiante.",
+                "zh": "你是女学生。"
+              },
+              {
+                "fr": "Nous sommes amis.",
+                "zh": "我们是朋友。"
+              },
+              {
+                "fr": "C’est mon livre.",
+                "zh": "这是我的书。"
+              },
+              {
+                "fr": "C’est ma valise.",
+                "zh": "这是我的行李箱。"
+              },
+              {
+                "fr": "Je fais mon lit.",
+                "zh": "我整理床铺。"
+              },
+              {
+                "fr": "Je fais mes devoirs.",
+                "zh": "我做作业。"
+              },
+              {
+                "fr": "Je fais ma valise.",
+                "zh": "我收拾行李。"
               }
             ]
           }

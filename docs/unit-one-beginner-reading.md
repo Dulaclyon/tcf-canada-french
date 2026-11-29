@@ -1,0 +1,3 @@
+# Unit 1 beginner reading
+
+Replaced the authored phonics-extension passage used by Foundations Unit 1 with ten short sentences using être, c’est, faire and the possessives already taught in the unit. Removed untaught prendre, jouer, pouvoir and profiter de from this reading. Added one translation per sentence and a short vocabulary review. The original imported PDF text, lesson IDs, exercise IDs and student records are unchanged. Existing pronunciation exercises do not depend on the removed passage. French sentence nodes keep article-paragraph so the existing segmented reading audio continues to work without speaking translations.
