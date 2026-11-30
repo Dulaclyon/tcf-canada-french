@@ -141,7 +141,7 @@ function addReadingAudio(root) {
   });
 
   const vocabulary = [...root.querySelectorAll('.grammar-table, .map-reading table, .article-notes table, .grammar-definition, .review-word-list, .phonics-word-list')].flatMap(block=>{
-    if(block.closest('.calendar-part, .article-rule-card, .phonics-group')?.querySelector('audio') || block.closest('.conjugation-card') || /^(?:Singulier|单数)$/u.test(block.tHead?.rows[0]?.cells[0]?.textContent?.trim()||''))return [];
+    if(block.closest('.calendar-part, .article-rule-card, .phonics-sound, .phonics-context')?.querySelector('audio') || block.closest('.conjugation-card') || /^(?:Singulier|单数)$/u.test(block.tHead?.rows[0]?.cells[0]?.textContent?.trim()||''))return [];
     if((block.closest('.grammar-table-wrap')||block).previousElementSibling?.querySelector('audio') || [...conjugations,...pronunciation].some(item=>item.container.contains(block)))return [];
     const rows=block.matches('table')?[...block.querySelectorAll('tbody tr')].map(row=>[...row.cells].map(cell=>cell.textContent)):[...block.querySelectorAll('dt')].map(term=>[term.textContent,term.nextElementSibling?.textContent]);
     const lines=vocabularyLines(rows);
