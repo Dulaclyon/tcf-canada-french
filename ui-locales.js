@@ -3244,3 +3244,7 @@ messages['月份名称朗读']={en:'Month pronunciation','zh-TW':'月份名稱�
 // Punctuation release: all sixteen symbols share one table, starting with le point.
 messages['符号']={en:'Symbol','zh-TW':'符號'};
 messages['法语名称']={en:'French name','zh-TW':'法語名稱'};
+
+// Punctuation audio release: paused pronunciation for all sixteen names.
+messages['标点符号朗读 · 法语合成语音 · 按表格顺序停顿跟读']={en:'Punctuation · Synthesized French · Listen and repeat in table order','zh-TW':'標點符號朗讀 · 法語合成語音 · 按表格順序停頓跟讀'};
+messages['标点符号名称朗读']={en:'Punctuation name pronunciation','zh-TW':'標點符號名稱朗讀'};
