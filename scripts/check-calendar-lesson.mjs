@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {calendarWeekdays,calendarMonths,renderCalendarLesson} from '../basic-verbs.js';
+assert.equal(calendarWeekdays.length,7);assert.equal(calendarMonths.length,12);assert.equal(new Set(calendarWeekdays.map(x=>x[0])).size,7);assert.equal(new Set(calendarMonths.map(x=>x[0])).size,12);
+const html=renderCalendarLesson();assert.equal((html.match(/<audio /g)||[]).length,2);assert.equal((html.match(/class="calendar-part"/g)||[]).length,2);
+for(const [word] of [...calendarWeekdays,...calendarMonths])assert(html.includes('lang="fr">'+word+'<'));
+for(const phrase of ['Quel jour sommes-nous aujourd’hui ?','Quelle date sommes-nous aujourd’hui ?','Nous sommes lundi.','Nous sommes le premier avril.'])assert(html.includes(phrase));
+for(const name of ['weekdays','months'])assert(fs.statSync('pronunciation-audio/calendar-'+name+'.m4a').size>10000);
+assert(!html.includes('data-human-recording'));
+console.log('Calendar lesson passed: two distinct questions/answer patterns, all 7 weekdays and 12 months, two synthesized recordings.');

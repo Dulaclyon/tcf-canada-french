@@ -102,3 +102,5 @@ execFileSync(process.execPath,['scripts/check-exercise-restore.mjs'],{stdio:'inh
 execFileSync(process.execPath,['scripts/check-access-expiry.mjs'],{stdio:'inherit'});
 
 execFileSync(process.execPath,['scripts/check-new-foundation-unit.mjs'],{stdio:'inherit'});
+
+execFileSync(process.execPath,['scripts/check-calendar-lesson.mjs'],{stdio:'inherit'});

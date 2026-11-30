@@ -24025,5 +24025,70 @@
     "source": "做自己的作业",
     "en": "to do your homework",
     "zh-TW": "做自己的作業"
+  },
+  {
+    "source": "一、问星期",
+    "en": "1. Asking the day of the week",
+    "zh-TW": "一、問星期"
+  },
+  {
+    "source": "二、问日期",
+    "en": "2. Asking the date",
+    "zh-TW": "二、問日期"
+  },
+  {
+    "source": "今天星期几？",
+    "en": "What day is it today?",
+    "zh-TW": "今天星期幾？"
+  },
+  {
+    "source": "今天星期一。",
+    "en": "Today is Monday.",
+    "zh-TW": "今天星期一。"
+  },
+  {
+    "source": "今天几月几日？",
+    "en": "What is today’s date?",
+    "zh-TW": "今天幾月幾日？"
+  },
+  {
+    "source": "今天是四月一日。",
+    "en": "Today is the first of April.",
+    "zh-TW": "今天是四月一日。"
+  },
+  {
+    "source": "今天是二月二日。",
+    "en": "Today is the second of February.",
+    "zh-TW": "今天是二月二日。"
+  },
+  {
+    "source": "今天是十一月二十九日。",
+    "en": "Today is the twenty-ninth of November.",
+    "zh-TW": "今天是十一月二十九日。"
+  },
+  {
+    "source": "回答星期：Nous sommes + 星期名称。表示今天是星期几时，星期前不加 le。",
+    "en": "Answer with Nous sommes + weekday. Do not use le before the weekday when naming today’s day.",
+    "zh-TW": "回答星期：Nous sommes + 星期名稱。表示今天是星期幾時，星期前不加 le。"
+  },
+  {
+    "source": "回答日期：Nous sommes le + 日期数字 + 月份。每月一日用 premier，其他日期用基数词；月份名称小写。",
+    "en": "Answer with Nous sommes le + day number + month. Use premier for the first of the month and cardinal numbers for other dates. Month names use lowercase.",
+    "zh-TW": "回答日期：Nous sommes le + 日期數字 + 月份。每月一日用 premier，其他日期用基數詞；月份名稱小寫。"
+  },
+  {
+    "source": "星期朗读 · 法语合成语音 · 每词后停顿跟读",
+    "en": "Weekdays · Synthesized French · Pause and repeat after each word",
+    "zh-TW": "星期朗讀 · 法語合成語音 · 每詞後停頓跟讀"
+  },
+  {
+    "source": "月份朗读 · 法语合成语音 · 每词后停顿跟读",
+    "en": "Months · Synthesized French · Pause and repeat after each word",
+    "zh-TW": "月份朗讀 · 法語合成語音 · 每詞後停頓跟讀"
+  },
+  {
+    "source": "日期例句",
+    "en": "Date examples",
+    "zh-TW": "日期例句"
   }
 ]

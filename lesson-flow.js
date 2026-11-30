@@ -59,7 +59,7 @@ export function buildLessonFlow(material,candidates=[]){
    const dateStart=section.text.indexOf('\nQuel jour sommes-nous');
    if(dateStart>=0)return [
     {...section,text:section.text.slice(0,dateStart)},
-    {...section,title:'日期与星期',text:section.text.slice(dateStart+1)}
+    {...section,title:'日期与星期',calendarTopic:true,text:section.text.slice(dateStart+1)}
    ];
   }
   if(section.title!=='天气')return [section];
