@@ -54,6 +54,7 @@ export function buildLessonFlow(material,candidates=[]){
   }
  }
  const organized=grammar.flatMap(section=>{
+  if(material.id==='lesson-16'&&section.title==='avoir besoin de')return [{...section,title:'常用动词短语'}];
   if(material.id!=='lesson-05')return [section];
   if(section.title==='数字'){
    const dateStart=section.text.indexOf('\nQuel jour sommes-nous');

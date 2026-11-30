@@ -1,0 +1,32 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {foundationMaterials,unitRoute,unitMaterialId} from '../unit-routes.js';
+import {vocabularyLines} from '../vocabulary-audio.js';
+import {buildLessonFlow} from '../lesson-flow.js';
+import {renderGrammar} from '../grammar-layout.js';
+const materials=JSON.parse(fs.readFileSync('src/data/materials.json','utf8'));
+assert.equal(foundationMaterials(materials).length,27);
+for(const [i,m] of foundationMaterials(materials).entries()){
+ assert.equal(unitRoute(materials,m.id),'unit/'+(i+1));
+ assert.equal(unitMaterialId(materials,String(i+1)),m.id);
+}
+assert.equal(unitMaterialId(materials,'15'),'lesson-16');
+for(const invalid of ['0','28','-1','1.5','01','undefined'])assert.equal(unitMaterialId(materials,invalid),null);
+assert.equal(unitRoute(materials,'grammar-sounds-basic'),unitRoute(materials,'lesson-02'));
+assert.deepEqual(vocabularyLines([['1','un / une','premier / première'],['2','deux','deuxième']]),['un / une','premier / première','deux','deuxième']);
+assert.deepEqual(vocabularyLines([['gare n.f','火车站'],['avec prep.','和……一起']]),['gare','avec']);
+assert.deepEqual(vocabularyLines([['Je lis un livre.','我读书。'],['Elle dort.','她睡觉。']]),[]);
+const flow=buildLessonFlow(materials.find(m=>m.id==='lesson-16'));
+const section=flow.grammar.find(s=>s.title==='常用动词短语');assert(section);
+const html=renderGrammar(section.text,section.title);
+assert.equal((html.match(/<section class="article-rule-card">/g)||[]).length,9);
+assert.equal((html.match(/<table /g)||[]).length,9);
+assert(html.includes('J’ai besoin de sommeil.</th>'));
+assert(!html.includes('<td>.'));
+const punctuation=flow.grammar.find(s=>s.title==='法语标点符号');
+const p=renderGrammar(punctuation.text,punctuation.title);
+assert.equal((p.match(/<audio /g)||[]).length,1);
+assert.equal((p.match(/<table /g)||[]).length,1);
+assert.equal((p.match(/<tr>/g)||[]).length,17);
+assert(fs.statSync('pronunciation-audio/punctuation.m4a').size>10000);
+console.log('Learning presentation passed: 27 public unit URLs, stable material IDs, vocabulary-only speech, nine expression groups, punctuation table and audio.');

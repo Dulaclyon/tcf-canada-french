@@ -3248,3 +3248,19 @@ messages['法语名称']={en:'French name','zh-TW':'法語名稱'};
 // Punctuation audio release: paused pronunciation for all sixteen names.
 messages['标点符号朗读 · 法语合成语音 · 按表格顺序停顿跟读']={en:'Punctuation · Synthesized French · Listen and repeat in table order','zh-TW':'標點符號朗讀 · 法語合成語音 · 按表格順序停頓跟讀'};
 messages['标点符号名称朗读']={en:'Punctuation name pronunciation','zh-TW':'標點符號名稱朗讀'};
+
+// Useful expressions release: nine individually labelled constructions in Unit 15.
+messages['常用动词短语']={en:'Useful verb expressions','zh-TW':'常用動詞短語'};
+
+// Unit routes and vocabulary release: visible numbers match URLs; short lists have paused French speech.
+messages["需要：avoir besoin de + 名词 / 动词原形；de 在元音前变为 d’。"]={"en": "Need: avoir besoin de + noun / infinitive. Use d’ before a vowel.", "zh-TW": "需要：avoir besoin de + 名詞 / 動詞原形；de 在元音前變為 d’。"};
+messages["注意：faire attention à + 名词 / 代词；注意 à + le → au，à + les → aux。"]={"en": "Pay attention: faire attention à + noun / pronoun. Note à + le → au and à + les → aux.", "zh-TW": "注意：faire attention à + 名詞 / 代詞；注意 à + le → au，à + les → aux。"};
+messages["开始做：se mettre à + 动词原形；反身代词随主语变化。"]={"en": "Begin doing: se mettre à + infinitive. The reflexive pronoun changes with the subject.", "zh-TW": "开始做：se mettre à + 動詞原形；反身代詞隨主語變化。"};
+messages["不得不做：être obligé(e) de + 动词原形；obligé 与主语作性数配合。"]={"en": "Have to: être obligé(e) de + infinitive. Obligé agrees with the subject in gender and number.", "zh-TW": "不得不做：être obligé(e) de + 動詞原形；obligé 与主語作性數配合。"};
+messages["想要：avoir envie de + 名词 / 动词原形，表示愿望。"]={"en": "Want: avoir envie de + noun / infinitive expresses a wish.", "zh-TW": "想要：avoir envie de + 名詞 / 動詞原形，表示愿望。"};
+messages["照顾 / 负责：s’occuper de + 人 / 事物；反身代词随主语变化。"]={"en": "Look after / take care of: s’occuper de + person / thing. The reflexive pronoun changes with the subject.", "zh-TW": "照顾 / 負責：s’occuper de + 人 / 事物；反身代詞隨主語變化。"};
+messages["习惯于：avoir l’habitude de + 名词 / 动词原形。"]={"en": "Be accustomed to: avoir l’habitude de + noun / infinitive.", "zh-TW": "習慣于：avoir l’habitude de + 名詞 / 動詞原形。"};
+messages["照顾 / 爱护：prendre soin de + 人 / 事物。"]={"en": "Look after / care for: prendre soin de + person / thing.", "zh-TW": "照顾 / 爱护：prendre soin de + 人 / 事物。"};
+messages["为……自豪：être fier / fière de + 名词 / 动词原形；形容词随主语变化。"]={"en": "Be proud of: être fier / fière de + noun / infinitive. The adjective agrees with the subject.", "zh-TW": "為……自豪：être fier / fière de + 名詞 / 動詞原形；形容詞隨主語變化。"};
+messages['短语朗读 · 法语合成语音 · 每项后停顿跟读']={en:'Expressions · Synthesized French · Pause and repeat after each item','zh-TW':'短語朗讀 · 法語合成語音 · 每項後停頓跟讀'};
+messages['常用动词短语朗读']={en:'Useful verb expression pronunciation','zh-TW':'常用動詞短語朗讀'};

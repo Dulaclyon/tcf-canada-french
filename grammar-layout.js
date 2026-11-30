@@ -192,6 +192,25 @@ export function renderGrammar(text, title = '') {
     const organized = articleTables(text);
     if (organized) return organized;
   }
+  if (/^(?:avoir besoin de|常用动词短语)$/u.test(title) && String(text).includes('se mettre à') && String(text).includes('prendre soin de')) {
+    const rules = {
+      'avoir besoin de':'需要：avoir besoin de + 名词 / 动词原形；de 在元音前变为 d’。',
+      'faire attention à':'注意：faire attention à + 名词 / 代词；注意 à + le → au，à + les → aux。',
+      'se mettre à':'开始做：se mettre à + 动词原形；反身代词随主语变化。',
+      'être obligé(e) de':'不得不做：être obligé(e) de + 动词原形；obligé 与主语作性数配合。',
+      'avoir envie de':'想要：avoir envie de + 名词 / 动词原形，表示愿望。',
+      's’occuper de':'照顾 / 负责：s’occuper de + 人 / 事物；反身代词随主语变化。',
+      'avoir l’habitude de':'习惯于：avoir l’habitude de + 名词 / 动词原形。',
+      'prendre soin de':'照顾 / 爱护：prendre soin de + 人 / 事物。',
+      'être fier / fière de':'为……自豪：être fier / fière de + 名词 / 动词原形；形容词随主语变化。'
+    };
+    const groups=[];
+    for(const line of String(text).split('\n').map(s=>s.trim()).filter(Boolean)){
+      if(rules[line])groups.push({name:line,lines:[]});
+      else if(groups.length)groups.at(-1).lines.push(line);
+    }
+    return '<div class="grammar-content useful-expression-reference"><figure class="calendar-recording"><figcaption>短语朗读 · 法语合成语音 · 每项后停顿跟读</figcaption><audio controls preload="metadata" src="./pronunciation-audio/useful-expressions.m4a" aria-label="常用动词短语朗读"></audio></figure>'+groups.map((g,i)=>'<section class="article-rule-card"><h3 class="grammar-subhead" lang="fr">'+String(i+1).padStart(2,'0')+' · '+escape(g.name)+'</h3><p class="grammar-rule">'+escape(rules[g.name])+'</p>'+table(['法语例句','中文释义'],g.lines.map(line=>{const pair=line.match(/^(.+?)([（(]?[\u3400-\u9fff].*)$/u);return pair?[pair[1].trim().replace(/^[–—]\s*/u,''),pair[2].trim()+(/^[（(]/u.test(pair[2].trim())&&!/[）)]$/u.test(pair[2].trim())?'）':'')]:[line,({'Elle fait attention à ses dépenses.':'她注意自己的开支。','Je me suis mis à apprendre le chinois.':'我开始学习中文了。','Je suis obligé de partir.':'我不得不离开。'})[line]||''];}))+'</section>').join('')+'</div>';
+  }
   if (title === '法语标点符号') {
     const rows = String(text).split('\n').map(line => line.match(/^(.+?)\s*→\s*(.+)$/u)).filter(Boolean).map(([,symbol,name]) => [symbol.trim(),name.trim()]);
     if (rows.length) return '<div class="grammar-content">' + '<figure class="calendar-recording"><figcaption>标点符号朗读 · 法语合成语音 · 按表格顺序停顿跟读</figcaption><audio controls preload="metadata" src="./pronunciation-audio/punctuation.m4a" aria-label="标点符号名称朗读"></audio></figure>' + table(['符号','法语名称'],rows) + '</div>';
