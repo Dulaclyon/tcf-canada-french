@@ -192,6 +192,10 @@ export function renderGrammar(text, title = '') {
     const organized = articleTables(text);
     if (organized) return organized;
   }
+  if (title === '法语标点符号') {
+    const rows = String(text).split('\n').map(line => line.match(/^(.+?)\s*→\s*(.+)$/u)).filter(Boolean).map(([,symbol,name]) => [symbol.trim(),name.trim()]);
+    if (rows.length) return '<div class="grammar-content">' + table(['符号','法语名称'],rows) + '</div>';
+  }
   const lines = reflowSourceLines(String(text ?? '').replace(/\s*-+>\s*/gu,' → ')).map(s=>s.replace(/^[•·]\s*/u,'')).flatMap(s=>s.replace(/([\u3400-\u9fff])\s+(?=(?:Je|J[’']|Tu|Il|Elle|Nous|Vous|Ils|Elles)\b)/gu,'$1\n').split('\n')).filter(Boolean);
   if (lines[0] === title.trim() || (/^(?:phonics|发音)$/iu.test(title) && /^phonics$/iu.test(lines[0]??''))) lines.shift();
   if (title === '发音' && /^Phonics?\s+发音/iu.test(lines[0] ?? '')) lines.shift();

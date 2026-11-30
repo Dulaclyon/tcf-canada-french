@@ -3240,3 +3240,7 @@ messages['零基础入门短文']={en:'First reading for absolute beginners','zh
 messages['星期名称朗读']={en:'Weekday pronunciation','zh-TW':'星期名稱朗讀'};
 messages['月份名称朗读']={en:'Month pronunciation','zh-TW':'月份名稱朗讀'};
 // Calendar release: separate weekday and date sections with two paused French recordings.
+
+// Punctuation release: all sixteen symbols share one table, starting with le point.
+messages['符号']={en:'Symbol','zh-TW':'符號'};
+messages['法语名称']={en:'French name','zh-TW':'法語名稱'};
