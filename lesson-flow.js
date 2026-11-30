@@ -54,7 +54,15 @@ export function buildLessonFlow(material,candidates=[]){
   }
  }
  const organized=grammar.flatMap(section=>{
-  if(material.id!=='lesson-05'||section.title!=='天气')return [section];
+  if(material.id!=='lesson-05')return [section];
+  if(section.title==='数字'){
+   const dateStart=section.text.indexOf('\nQuel jour sommes-nous');
+   if(dateStart>=0)return [
+    {...section,text:section.text.slice(0,dateStart)},
+    {...section,title:'日期与星期',text:section.text.slice(dateStart+1)}
+   ];
+  }
+  if(section.title!=='天气')return [section];
   const marker=/^tion 的发音\s*$/mu.exec(section.text);
   if(!marker)return [section];
   return [{...section,text:section.text.slice(0,marker.index).trim(),weather:true},{...section,title:'发音',text:section.text.slice(marker.index).trim()}];

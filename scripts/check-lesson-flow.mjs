@@ -28,3 +28,9 @@ const timeFlow=buildLessonFlow(materials.find(m=>m.id==='lesson-04'));
 const numberAt=timeFlow.grammar.findIndex(s=>s.numbersTopic);
 assert(numberAt>=0);assert(timeFlow.grammar[numberAt+1].timeQuestions);
 assert(!timeFlow.readings.some(r=>/^numbers\s+数字/mu.test(r.text)));
+
+const fourth=buildLessonFlow(materials.find(m=>m.id==='lesson-05'));
+const dates=fourth.grammar.find(s=>s.title==='日期与星期');assert(dates,'Unit 4 dates must come from the source section, not only a supplement');
+for(const word of ['Quel jour sommes-nous','Quelle date sommes-nous','lundi','mardi','mercredi','jeudi','vendredi','samedi','dimanche','janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'])assert(dates.text.includes(word),'Unit 4 missing date source: '+word);
+assert(!fourth.grammar.find(s=>s.title==='数字').text.includes('janvier'),'Keep source dates separate from numbers');
+assert(fourth.grammar.find(s=>s.title==='天气').text.includes('il pleut'));

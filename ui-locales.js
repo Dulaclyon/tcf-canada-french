@@ -3234,3 +3234,5 @@ messages["常用动词（4）"]={"en": "Everyday verbs (4)", "zh-TW": "常用動
 messages['不规则动词']={en:'Irregular verbs','zh-TW':'不規則動詞'};
 
 messages['零基础入门短文']={en:'First reading for absolute beginners','zh-TW':'零基礎入門短文'};
+
+// Unit 4 release: full source date section is split before weather, including all weekdays and months.
