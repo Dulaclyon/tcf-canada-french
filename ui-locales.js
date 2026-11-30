@@ -3266,3 +3266,8 @@ messages['短语朗读 · 法语合成语音 · 每项后停顿跟读']={en:'Exp
 messages['常用动词短语朗读']={en:'Useful verb expression pronunciation','zh-TW':'常用動詞短語朗讀'};
 
 // Audio placement release: Numbers excludes the separate date-and-weekday recording.
+
+// Number audio placement v2: beside number list; duration comparison belongs to duration.
+
+messages['数字朗读 · 法语合成语音 · 每项后停顿跟读']={en:'Numbers · Synthesized French · Pause and repeat after each item','zh-TW':'數字朗讀 · 法語合成語音 · 每項後停頓跟讀'};
+messages['数字名称朗读']={en:'Number pronunciation','zh-TW':'數字名稱朗讀'};
