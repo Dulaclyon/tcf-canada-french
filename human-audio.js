@@ -46,7 +46,7 @@ const recordings = [
   },
   {
     "lesson": 5,
-    "title": "数字",
+    "title": "日期与星期",
     "label": "日期与星期朗读",
     "file": "original-05-07.m4a",
     "source": "leçon 5/Amica Swan Lake 70(1).m4a"

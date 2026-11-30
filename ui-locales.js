@@ -3264,3 +3264,5 @@ messages["照顾 / 爱护：prendre soin de + 人 / 事物。"]={"en": "Look aft
 messages["为……自豪：être fier / fière de + 名词 / 动词原形；形容词随主语变化。"]={"en": "Be proud of: être fier / fière de + noun / infinitive. The adjective agrees with the subject.", "zh-TW": "為……自豪：être fier / fière de + 名詞 / 動詞原形；形容詞隨主語變化。"};
 messages['短语朗读 · 法语合成语音 · 每项后停顿跟读']={en:'Expressions · Synthesized French · Pause and repeat after each item','zh-TW':'短語朗讀 · 法語合成語音 · 每項後停頓跟讀'};
 messages['常用动词短语朗读']={en:'Useful verb expression pronunciation','zh-TW':'常用動詞短語朗讀'};
+
+// Audio placement release: Numbers excludes the separate date-and-weekday recording.
