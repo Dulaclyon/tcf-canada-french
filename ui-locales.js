@@ -3271,3 +3271,14 @@ messages['常用动词短语朗读']={en:'Useful verb expression pronunciation',
 
 messages['数字朗读 · 法语合成语音 · 每项后停顿跟读']={en:'Numbers · Synthesized French · Pause and repeat after each item','zh-TW':'數字朗讀 · 法語合成語音 · 每項後停頓跟讀'};
 messages['数字名称朗读']={en:'Number pronunciation','zh-TW':'數字名稱朗讀'};
+
+// Unit practice reset release: clear one unit's answers and recalculate learning progress.
+messages['重新练习']={en:'Start again','zh-TW':'重新練習'};
+messages['已作答 {done} / {total} 题']={en:'{done} / {total} answered','zh-TW':'已作答 {done} / {total} 題'};
+messages['重新练习会清除本单元所有已保存的练习答案和待自评答案，并降低练习进度。其他单元、笔记和提交记录不受影响。']={en:'Starting again clears this unit’s saved exercise answers and pending self-assessments, and reduces exercise progress. Other units, notes and submissions are kept.','zh-TW':'重新練習會清除本單元所有已儲存的練習答案和待自評答案，並降低練習進度。其他單元、筆記和提交紀錄不受影響。'};
+messages['确认重新练习']={en:'Confirm start again','zh-TW':'確認重新練習'};
+messages['正在重置并保存…']={en:'Resetting and saving…','zh-TW':'正在重設並儲存…'};
+messages['重置未保存，原答案仍保留。请检查网络后重试。']={en:'Reset was not saved. Your original answers are still kept. Check your connection and retry.','zh-TW':'重設未儲存，原答案仍保留。請檢查網路後重試。'};
+messages['本单元练习已重置，学习进度已更新。']={en:'This unit’s exercises have been reset and learning progress updated.','zh-TW':'本單元練習已重設，學習進度已更新。'};
+
+messages['取消']={en:'Cancel','zh-TW':'取消'};

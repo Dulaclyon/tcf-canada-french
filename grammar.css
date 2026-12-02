@@ -382,3 +382,13 @@
 .article-notes .review-word-list dt{font-size:17px;font-weight:500;line-height:1.65;color:#273241;overflow-wrap:break-word}.article-notes .review-word-list dd{margin:0;font-size:15px;line-height:1.75;color:#576273}.article-notes .review-pos{font-size:12px;font-weight:400;color:#7a8491;white-space:nowrap;margin-left:5px}
 .article-notes .grammar-subhead{font-size:16px!important;font-weight:500;line-height:1.8;margin:8px 0;padding:0;background:none;border:0}.article-notes .grammar-zh{color:#576273}.article-notes .grammar-table-wrap{margin:12px 0;border-color:#e2e5e9}.article-notes .grammar-table th,.article-notes .grammar-table td{padding:10px 14px;font-size:15px}.article-notes .grammar-table thead th{background:#fafbfc}
 @media(max-width:600px){.article-notes .review-word-list>div{grid-template-columns:minmax(100px,.8fr) minmax(0,1.4fr);gap:16px;padding:10px 0}.article-notes .review-word-list dt{font-size:16px}.article-notes .review-word-list dd{font-size:14px}}
+
+.unit-practice-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.unit-practice-heading h2{font-size:24px;color:#4b2f34;margin:0}
+.unit-practice-actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.unit-practice-actions button{font-size:14px;padding:9px 16px;min-height:40px}
+.unit-practice-confirm{border:1px solid #dbc4c8;background:#faf5f6;border-radius:10px;padding:18px;margin-bottom:18px}
+.unit-practice-confirm[hidden]{display:none}
+.unit-practice-confirm p{margin:0 0 14px;line-height:1.75}
+.unit-practice-status{font-size:14px;color:#70585e;line-height:1.6}
+.unit-practice-status:empty{display:none}
