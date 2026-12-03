@@ -20,3 +20,6 @@ assert.equal(originalLessonAudio(99,'missing'),'');
 console.log(`${recordings.length} human recording mappings verified against current lesson topics.`);
 
 const app=await readFile('app.js','utf8');assert(!app.includes("return originalLessonAudio(m.lesson,'发音')+renderPronunciation"));
+
+for(const [title,file] of [['复习短文1','unit-09-penny-cres-68.m4a'],['复合过去时短文','unit-09-penny-cres-69.m4a']]){const html=originalLessonAudio(9,title);assert.equal((html.match(/<audio /g)||[]).length,1);assert(html.includes(file));}
+console.log('Unit 9 has one matching teacher recording per passage; original-audio passages are excluded from synthetic playback.');

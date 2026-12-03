@@ -122,7 +122,21 @@ const recordings = [
     "label": "法国的四季",
     "file": "penny-cres-63.m4a",
     "source": "人工发音待上传/Penny Cres 63.m4a"
-  }
+  },
+{
+  "lesson": 9,
+  "title": "复习短文1",
+  "label": "复习短文1朗读",
+  "file": "unit-09-penny-cres-68.m4a",
+  "source": "人工发音待上传/Penny Cres 68.m4a"
+},
+{
+  "lesson": 9,
+  "title": "复合过去时短文",
+  "label": "复合过去时短文朗读",
+  "file": "unit-09-penny-cres-69.m4a",
+  "source": "人工发音待上传/Penny Cres 69.m4a"
+}
 ];
 export {recordings};
 export function originalLessonAudio(lesson,title) {

@@ -3282,3 +3282,7 @@ messages['重置未保存，原答案仍保留。请检查网络后重试。']={
 messages['本单元练习已重置，学习进度已更新。']={en:'This unit’s exercises have been reset and learning progress updated.','zh-TW':'本單元練習已重設，學習進度已更新。'};
 
 messages['取消']={en:'Cancel','zh-TW':'取消'};
+
+// Unit 9 human audio release: two teacher recordings replace synthesized passage playback.
+messages['复习短文1朗读']={en:'Review passage 1 · teacher recording','zh-TW':'複習短文1朗讀'};
+messages['复合过去时短文朗读']={en:'Passé composé passage · teacher recording','zh-TW':'複合過去時短文朗讀'};
