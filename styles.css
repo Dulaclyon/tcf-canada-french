@@ -135,3 +135,8 @@ html[lang="en"] .section-locked::after{content:"Locked"}html[lang="zh-Hant-TW"] 
 .audio-playback-status{font-size:13px;color:#76565f;line-height:1.5}
 .audio-touch-controls a[hidden]{display:none}
 @media(pointer:coarse),(max-width:760px){.audio-touch-play{display:inline-flex;align-items:center;justify-content:center}audio{max-width:100%;min-height:44px;touch-action:manipulation}}
+
+.reading-audio{min-height:44px;touch-action:manipulation}
+.read-aloud-status{display:inline-block;font-size:13px;line-height:1.6;color:#76565f;margin:0 8px}
+.read-aloud-status:empty{display:none}
+audio[data-read-aloud-file]{display:none!important}

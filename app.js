@@ -1,4 +1,6 @@
-import {mountAudioPlayback} from './audio-playback.js';
+import {speechRecordingKey} from './speech-recording-key.js';
+import {speechRecordings} from './speech-recordings.js';
+import {mountAudioPlayback,mountHostedReadAloud} from './audio-playback.js';
 import {unitPracticeStatus,resetUnitPractice} from './unit-practice-reset.js';
 import {vocabularyLines} from './vocabulary-audio.js';
 import {unitRoute,unitMaterialId} from './unit-routes.js';
@@ -170,7 +172,12 @@ function addReadingAudio(root) {
     button.type = 'button';
     button.className = 'reading-audio';
     button.textContent = '合成朗读';
+    const plan=speechPlan(lines,{conjugation:isConjugation,pronunciation:isPronunciation});
+    const section=container.hasAttribute('data-listening-text')?'listening':'basics';
+    button.dataset.speechPlan=JSON.stringify(plan);button.dataset.speechSection=section;
     container.before(button);
+    const recording=speechRecordings[speechRecordingKey(plan,section)];
+    if(recording){mountHostedReadAloud(button,recording,{stop:stopReading,translate:t});continue;}
     button.onclick = () => {
       const wasPlaying = activeReadingButton === button;
       stopReading();

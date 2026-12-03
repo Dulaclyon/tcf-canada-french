@@ -110,3 +110,5 @@ execFileSync(process.execPath,['scripts/check-learning-presentation.mjs'],{stdio
 execFileSync(process.execPath,['scripts/check-unit-practice-reset.mjs'],{stdio:'inherit'});
 
 execFileSync(process.execPath,['scripts/check-mobile-audio.mjs'],{stdio:'inherit'});
+
+execFileSync(process.execPath,['scripts/check-hosted-speech.mjs'],{stdio:'inherit'});

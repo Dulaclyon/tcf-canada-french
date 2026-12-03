@@ -1,0 +1,2332 @@
+{
+  "basics-9f65de0b": {
+    "plan": {
+      "pause": 300,
+      "rate": 0.88,
+      "segments": [
+        "Je suis Paul.",
+        "Je suis étudiant.",
+        "Tu es Marie.",
+        "Tu es étudiante.",
+        "Nous sommes amis.",
+        "C’est mon livre.",
+        "C’est ma valise.",
+        "Je fais mon lit.",
+        "Je fais mes devoirs.",
+        "Je fais ma valise."
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-96b25be5": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "ce +",
+        "ce quartier",
+        "cet +",
+        "cet hôtel",
+        "cette +",
+        "cette adresse",
+        "ces +",
+        "ces quartiers / ces adresses"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-e4b636c2": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "Un lit",
+        "le lit",
+        "Une voiture",
+        "la voiture",
+        "Une photo",
+        "la photo",
+        "Un travail",
+        "le travail",
+        "Une maison",
+        "la maison",
+        "Un restaurant",
+        "le restaurant",
+        "Une valise",
+        "la valise"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-1e7f3d4d": {
+    "plan": {
+      "pause": 300,
+      "rate": 0.88,
+      "segments": [
+        "Salut! Cécile.",
+        "Salut ! Marc.",
+        "Où vas-tu ?",
+        "Je vais chez Jacques. Et toi, où est-ce que tu vas ?",
+        "Moi, je vais à la piscine.",
+        "C'est toi ? Luc. Salut !",
+        "Salut! Cécile !",
+        "C'est Annie DUFOUR là-bas ?",
+        "Oui, c'est Annie DUFOUR.",
+        "Où va-t-elle avec sa valise?",
+        "Elle va à la gare.",
+        "À la gare? Mais pourquoi ?",
+        "Pourquoi ?! Elle va à Paris !"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-4e1a8a75": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "gare",
+        "avec",
+        "vous"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-e50b788c": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "Où",
+        "where",
+        "Où est-ce que",
+        "Pourquoi",
+        "why",
+        "Comment",
+        "how",
+        "quel",
+        "quelle",
+        "which"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-e02f375c": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "un livre",
+        "une maison"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-76f497fc": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "Je suis",
+        "tu es",
+        "il est",
+        "elle est",
+        "nous sommes",
+        "vous êtes",
+        "ils sont",
+        "elles sont"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-24beb9ff": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "Je fais",
+        "tu fais",
+        "il fait",
+        "elle fait",
+        "nous faisons",
+        "vous faites",
+        "ils font",
+        "elles font"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-3a162c47": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "J’ai",
+        "tu as",
+        "il a",
+        "elle a",
+        "nous avons",
+        "vous avez",
+        "ils ont",
+        "elles ont"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-ed1a5030": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "Je vais",
+        "tu vas",
+        "il va",
+        "elle va",
+        "nous allons",
+        "vous allez",
+        "ils vont",
+        "elles vont"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-7df02236": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "J’habite",
+        "tu habites",
+        "il habite",
+        "elle habite",
+        "nous habitons",
+        "vous habitez",
+        "ils habitent",
+        "elles habitent"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-6ae59109": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "Je viens",
+        "tu viens",
+        "il vient",
+        "elle vient",
+        "nous venons",
+        "vous venez",
+        "ils viennent",
+        "elles viennent"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-11b5a45d": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "pouvoir",
+        "pouvoir +",
+        "vouloir",
+        "vouloir +",
+        "devoir",
+        "devoir +"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-441f093e": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je me dépêche",
+        "tu te dépêches",
+        "il se dépêche",
+        "nous nous dépêchons",
+        "vous vous dépêchez",
+        "ils se dépêchent"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-5fbcfce8": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "quatre-vingts",
+        "quatre-vingt-deux",
+        "deux cents",
+        "deux cent trois"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-b8da22a3": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je déteste",
+        "tu détestes",
+        "il déteste",
+        "nous détestons",
+        "vous détestez",
+        "ils détestent"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-271c716b": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je gèle",
+        "tu gèles",
+        "il gèle",
+        "nous gelons",
+        "vous gelez",
+        "ils gèlent"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-1d5b98df": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je finis",
+        "tu finis",
+        "il finit",
+        "nous finissons",
+        "vous finissez",
+        "ils finissent"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-0eaed35f": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je verdis",
+        "tu verdis",
+        "il verdit",
+        "nous verdissons",
+        "vous verdissez",
+        "ils verdissent"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-82738731": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je fleuris",
+        "tu fleuris",
+        "il fleurit",
+        "nous fleurissons",
+        "vous fleurissez",
+        "ils fleurissent"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-f47a8585": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je mûris",
+        "tu mûris",
+        "il mûrit",
+        "nous mûrissons",
+        "vous mûrissez",
+        "ils mûrissent"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-f1ecfe13": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je jaunis",
+        "tu jaunis",
+        "il jaunit",
+        "nous jaunissons",
+        "vous jaunissez",
+        "ils jaunissent"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-c86cc634": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "le temps",
+        "le ciel",
+        "la neige",
+        "le vent",
+        "l'hiver",
+        "le Nord",
+        "la région",
+        "les saisons",
+        "le Sud",
+        "décembre",
+        "la France",
+        "le printemps",
+        "le mois de mars",
+        "la verdure",
+        "les fleurs",
+        "les arbres",
+        "l'été",
+        "la pluie",
+        "le soleil",
+        "les cultures",
+        "les fruits",
+        "l'automne",
+        "le tapis",
+        "la robe rousse",
+        "les herbes",
+        "les feuilles",
+        "la bise",
+        "l'année",
+        "les zones tempérées",
+        "la fin",
+        "le retour"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-958f92b8": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "neiger",
+        "geler",
+        "souffler",
+        "détester",
+        "plaire",
+        "pleuvoir",
+        "finir",
+        "arriver",
+        "verdir",
+        "fleurir",
+        "accueillir",
+        "venir",
+        "pousser",
+        "grandir",
+        "partir",
+        "rougir",
+        "jaunir",
+        "mûrir",
+        "tomber",
+        "revenir",
+        "attendre"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-be9cfacf": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "roux/rousse",
+        "beau/belle",
+        "tempérées",
+        "jaune"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-fd2806a9": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "des +",
+        "du +",
+        "de la",
+        "de l'"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-b296c290": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "libre",
+        "belle"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-735ff4e8": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "aujourd’hui",
+        "maintenant",
+        "bien",
+        "aussi",
+        "tout",
+        "seul"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-616fc45b": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "partir",
+        "arriver",
+        "en attendant"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-51b3d9bf": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "ranger",
+        "quitter",
+        "vérifier",
+        "oublier"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-940ca418": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "retrouver",
+        "attendre",
+        "penser",
+        "prendre"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-c524ba94": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "Je vais prendre le train ce soir à la gare. 我即将今晚去火车站乘坐火车 partir : je pars",
+        "tu pars",
+        "il part",
+        "nous partons",
+        "vous partez",
+        "ils partent",
+        "elles partent"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-df29dba1": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "Je prends",
+        "tu prends",
+        "il prend",
+        "elle prend",
+        "nous prenons",
+        "vous prenez",
+        "ils prennent",
+        "elles prennent"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-2c5c4555": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "être en train de +",
+        "rendre visite à qn",
+        "prendre le train",
+        "ne rien oublier"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-22f173d1": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "Je ne veux rien manger. Nous ne voulons rien boire. 动词&变位复习 vouloir 想要 Je veux",
+        "tu veux",
+        "il veut",
+        "nous voulons",
+        "vous voulez",
+        "ils veulent",
+        "elles veulent"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-c66e2d42": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "Je veux prendre le train parce que je veux aller à Paris Je veux une chaise. 我想要一把椅子 Nous voulons une table. 我们想要一张桌子 pouvoir 能 Je peux",
+        "tu peux",
+        "il peut",
+        "nous pouvons",
+        "vous pouvez",
+        "ils peuvent",
+        "elles peuvent"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-48c0cb77": {
+    "plan": {
+      "pause": 300,
+      "rate": 0.88,
+      "segments": [
+        "En hiver, il fait froid. Je finis toujours mes devoirs rapidement pour rester au chaud. Le matin, je choisis mes vêtements chauds. Je mets un manteau, mais je réagis vite quand il neige, et je sors avec une écharpe et des gants.",
+        "Quand je suis à la maison, je réfléchis à mes projets pour la journée. Je grandis un peu chaque jour, alors je dois bien organiser mon temps. Parfois, je réussis à tout faire. Parfois, c’est difficile. L’après-midi, je finis mes leçons et je maigris un peu car je ne mange pas trop en hiver.",
+        "Le soir, je choisis un bon livre. Je lis tranquillement près de la cheminée. Avant de dormir, je réfléchis encore à ma journée. Puis, je dors paisiblement. L’hiver est froid, mais chez moi, je me réjouis de la chaleur et de la tranquillité. Le matin, je me réveille à 7 heures. Je me lève tout de suite. Je me lave le visage et les mains. Puis, je m’habille. Je me brosse les dents après le petit déjeuner. Ensuite, je me prépare pour aller à l’école. Je me dépêche, car je ne veux pas être en retard. À midi, je me repose un peu après le déjeuner. Je me détends et je me relaxe dans ma chambre.",
+        "L’après-midi, je me concentre en classe. Je m’amuse aussi avec mes amis pendant la récréation.",
+        "Le soir, je me douche. Après ça, je me mets en pyjama. Je me brosse encore les dents. Enfin, je me couche à 22 heures. Je m’endors vite, fatigué mais content."
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-8dda2cc1": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "Un peu de",
+        "Beaucoup de",
+        "Trop de"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-9432e69d": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je pars",
+        "tu pars",
+        "il part",
+        "nous partons",
+        "vous partez",
+        "ils partent"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-61bd46fd": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je choisis",
+        "tu choisis",
+        "il choisit",
+        "nous choisissons",
+        "vous choisissez",
+        "ils choisissent"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-913a398f": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je sors",
+        "tu sors",
+        "il sort",
+        "nous sortons",
+        "vous sortez",
+        "ils sortent"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-398f868d": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je mets",
+        "tu mets",
+        "il met",
+        "nous mettons",
+        "vous mettez",
+        "ils mettent"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-f33591e6": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "Réfléchir",
+        "réfléchir à quelque chose"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-031aad4e": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je me réveille",
+        "tu te réveilles",
+        "il se réveille",
+        "nous nous réveillons",
+        "vous vous réveillez",
+        "ils se réveillent"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-e6d46eca": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je me lève",
+        "tu te lèves",
+        "il se lève",
+        "nous nous levons",
+        "vous vous levez",
+        "ils se lèvent"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-5ed82f02": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je me lave",
+        "tu te laves",
+        "il se lave",
+        "nous nous lavons",
+        "vous vous lavez",
+        "ils se lavent"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-a7f2e9f4": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je m’habille",
+        "tu t’habilles",
+        "il s’habille",
+        "nous nous habillons",
+        "vous vous habillez",
+        "ils s’habillent"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-e88733fc": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je me couche",
+        "tu te couches",
+        "il se couche",
+        "nous nous couchons",
+        "vous vous couchez",
+        "ils se couchent"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-01f99ff6": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "Rapide",
+        "rapidement →",
+        "Heureux",
+        "heureusement →",
+        "Content",
+        "avec satisfaction →"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-e8b41f23": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "j’ouvre",
+        "tu ouvres",
+        "il ouvre",
+        "nous ouvrons",
+        "vous ouvrez",
+        "ils ouvrent"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-a8dbb96a": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je lis",
+        "tu lis",
+        "il lit",
+        "nous lisons",
+        "vous lisez",
+        "ils lisent"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-6ed8fdd7": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je bois",
+        "tu bois",
+        "il boit",
+        "nous buvons",
+        "vous buvez",
+        "ils boivent"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-99a70919": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je vois",
+        "tu vois",
+        "il voit",
+        "nous voyons",
+        "vous voyez",
+        "ils voient"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-88c7a4c7": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je cours",
+        "tu cours",
+        "il court",
+        "nous courons",
+        "vous courez",
+        "ils courent"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-62a66b9f": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je ris",
+        "tu ris",
+        "il rit",
+        "nous rions",
+        "vous riez",
+        "ils rient"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-80c4bb60": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je connais",
+        "tu connais",
+        "il connaît",
+        "nous connaissons",
+        "vous connaissez",
+        "ils connaissent"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-404f4c09": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je vis",
+        "tu vis",
+        "il vit",
+        "nous vivons",
+        "vous vivez",
+        "ils vivent"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-75b1dfc3": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je prends",
+        "tu prends",
+        "il prend",
+        "nous prenons",
+        "vous prenez",
+        "ils prennent"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-b6c90019": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "j’arrive",
+        "tu arrives",
+        "il arrive",
+        "nous arrivons",
+        "vous arrivez",
+        "ils arrivent"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-2a3b3ec8": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je dis",
+        "tu dis",
+        "il dit",
+        "nous disons",
+        "vous dites",
+        "ils disent"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-7758d66b": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je fais",
+        "tu fais",
+        "il fait",
+        "nous faisons",
+        "vous faites",
+        "ils font"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-0073d671": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je vais",
+        "tu vas",
+        "il va",
+        "nous allons",
+        "vous allez",
+        "ils vont"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-6fa324a3": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je crois",
+        "tu crois",
+        "il croit",
+        "nous croyons",
+        "vous croyez",
+        "ils croient"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-2cc02ad4": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je mange",
+        "tu manges",
+        "il mange",
+        "nous mangeons",
+        "vous mangez",
+        "ils mangent"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-cd9eef39": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je sers",
+        "tu sers",
+        "il sert",
+        "nous servons",
+        "vous servez",
+        "ils servent"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-cebb0cbc": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je dors",
+        "tu dors",
+        "il dort",
+        "nous dormons",
+        "vous dormez",
+        "ils dorment"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-42fe49df": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je sens",
+        "tu sens",
+        "il sent",
+        "nous sentons",
+        "vous sentez",
+        "ils sentent"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-49cea250": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "le matin",
+        "la fenêtre",
+        "le ciel",
+        "le jardin",
+        "les fleurs",
+        "le chat",
+        "un arbre",
+        "mon vélo",
+        "les pneus",
+        "le soir"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-72b329d9": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je vois",
+        "tu vois",
+        "il voit",
+        "nous voyons",
+        "vous voyez",
+        "ils voient",
+        "elles voient"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-e8778087": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je deviens",
+        "tu deviens",
+        "il devient",
+        "elle devient",
+        "nous devenons",
+        "vous devenez",
+        "ils deviennent",
+        "elles deviennent"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-b8ac7e2e": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je dors",
+        "tu dors",
+        "il dort",
+        "nous dormons",
+        "vous dormez",
+        "ils dorment",
+        "elles dorment"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-bd1ee8d6": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "préparer → a préparé",
+        "ranger → a rangé",
+        "laver → as lavé",
+        "étudier → j’ai étudié",
+        "manger → avons mangé",
+        "regarder → avez regardé",
+        "jouer → ont joué",
+        "sauter → ont sauté",
+        "crier → ont crié",
+        "écouter → avez écouté",
+        "parler → avons parlé"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-4628ac34": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "terminer",
+        "a terminé",
+        "fermer",
+        "as fermé",
+        "allumer",
+        "a allumé （"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-7028ab37": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "La porte",
+        "the door",
+        "La fenêtre",
+        "the window",
+        "La chambre",
+        "the bedroom",
+        "La salle de séjour",
+        "the living room",
+        "La salle à manger",
+        "the dining room",
+        "La cuisine",
+        "the kitchen",
+        "La salle de bain",
+        "the bathroom"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-cc60afed": {
+    "plan": {
+      "pause": 300,
+      "rate": 0.88,
+      "segments": [
+        "Le dimanche matin, elle et sa cousine Clara ont décidé de faire une promenade. Elles ont marché le long de la rivière, en observant les fleurs. Ensuite, elles se sont arrêtées au bord de l’eau pour discuter tranquillement. Puis, elles ont grossi un peu après avoir mangé des biscuits. Julie a rougi quand un garçon est passé près d’elle. Ensuite, elle a grandi dans son cœur, car elle a compris qu’elle aime passer du temps en famille. Son petit frère Paul a bondi dans le salon avec énergie, et les parents ont applaudi sa joie. Julie a apprécié chaque moment du week-end."
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-c601ec48": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "marcher → ont marché",
+        "apprécier → a apprécié"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-e49e61e6": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "rougir → a rougi",
+        "grandir → a grandi",
+        "bondir → a bondi",
+        "applaudir → ont applaudi"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-48e91856": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "grossir",
+        "ont grossi maigrir"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-675dc144": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "s’arrêter",
+        "se sont arrêtées"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-c564bb8a": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "prendre une décision",
+        "décider"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-4efce65a": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "Faire la valise",
+        "pack the suitcase",
+        "Faire le lit",
+        "make the bed",
+        "Faire les devoirs",
+        "do homework",
+        "Faire une promenade",
+        "take a walk",
+        "Prendre une décision",
+        "make a decision"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-58667a32": {
+    "plan": {
+      "pause": 300,
+      "rate": 0.88,
+      "segments": [
+        "Hier, je me suis réveillé à 7 heures. Je me suis levé tout de suite. Ensuite, je suis allé dans la salle de bain. Là, je me suis lavé le visage et je me suis brossé les dents. Puis, je me suis habillé et j’ai mangé avec ma famille. Mon frère s’est réveillé à 7h30. Il s’est préparé pour l’école. Nous nous sommes coiffés devant le miroir. Après l’école, je me suis reposé, puis douché et mis en pyjama. À 9 heures, je me suis couché. Je me suis endormi très vite."
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-b1ed1a45": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "Un petit frère",
+        "younger brother",
+        "Un grand frère",
+        "older brother",
+        "Une petite sœur",
+        "younger sister",
+        "Une grande sœur",
+        "older sister",
+        "Bondir",
+        "to jump",
+        "Applaudir",
+        "to applaud",
+        "Se réjouir de",
+        "to rejoice about",
+        "Apprécier",
+        "to enjoy/appreciate"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-c6da94e6": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "Step 1：",
+        "Step 2：",
+        "Step 3：",
+        "Step 4："
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-eb282dad": {
+    "plan": {
+      "pause": 300,
+      "rate": 0.88,
+      "segments": [
+        "Je vis avec mes parents. Mon père est grand et très gentil. Il travaille beaucoup. Ma mère est calme, patiente et toujours heureuse. Elle aime lire et cuisiner. Ma sœur est encore jeune. Elle est parfois timide, mais souvent drôle. Moi, je suis curieux et plein d’énergie le matin ! Notre maison est petite, mais elle est propre et confortable. Le soir, nous dînons ensemble et parlons de notre journée. C’est simple, mais j’aime ma vie."
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-0fbb8851": {
+    "plan": {
+      "pause": 300,
+      "rate": 0.88,
+      "segments": [
+        "Dans mon quartier, il y a des gens très différents. Monsieur Paul est un homme grand et mince. Il est aussi très généreux. Il aide souvent ses voisins. Madame Rose est petite et un peu ronde, mais elle est très belle et toujours gentille. Son mari, par contre, est assez vieux et un peu radin. Il ne parle presque jamais aux autres. En face de chez moi, il y a un jeune garçon. Il est jeune, pauvre, mais très intelligent. Il travaille tous les jours pour aider sa famille. À côté, habite une dame très riche. Elle a une grande voiture rouge et une maison chaleureuse, mais elle est parfois un peu froide avec les autres.",
+        "Moi, je ne suis ni beau ni laid, ni riche ni pauvre. Mais je suis heureux, et c’est le plus important."
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-f6a20fc9": {
+    "plan": {
+      "pause": 300,
+      "rate": 0.88,
+      "segments": [
+        "Ma famille prépare un voyage. Ma fille regarde les détails du trajet sur une feuille. Nous achèterons des billets demain. Après le travail, nous parlerons des activités à faire ensemble."
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-003f1a33": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "généreux",
+        "généreuse",
+        "radin",
+        "radine",
+        "intelligent",
+        "intelligente",
+        "bête",
+        "gentil",
+        "gentille",
+        "méchant",
+        "méchante",
+        "timide",
+        "drôle",
+        "calme",
+        "chaleureux",
+        "chaleureuse",
+        "froid",
+        "froide"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-55fd5785": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "heureux",
+        "heureuse",
+        "triste",
+        "fatigué",
+        "fatiguée",
+        "malade",
+        "stressé",
+        "stressée",
+        "curieux",
+        "curieuse"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-ee26313c": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "chaud",
+        "chaude",
+        "froid",
+        "froide",
+        "propre",
+        "sale",
+        "confortable",
+        "simple"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-f584cf8c": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "riche",
+        "pauvre"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-9a18d86c": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "Adjectives:",
+        "Nouns:",
+        "Verbs:",
+        "others:"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-d3236bd3": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "magnifique",
+        "différent",
+        "grand",
+        "célèbre",
+        "animé",
+        "cher/chère",
+        "touristique",
+        "beau/belle",
+        "stressant",
+        "impressionnant",
+        "agréable"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-c5051258": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "ville",
+        "année",
+        "monument",
+        "rue",
+        "prix",
+        "cuisine",
+        "vie",
+        "avis"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-062a5f12": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "aller",
+        "penser",
+        "préférer"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-94ecde09": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "en revanche -",
+        "surtout -"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-17143d20": {
+    "plan": {
+      "pause": 300,
+      "rate": 0.88,
+      "segments": [
+        "Quand j’étais petit, j’habitais dans un petit village. Il y avait une grande forêt derrière ma maison. Chaque matin, je me levais tôt et je regardais les oiseaux par la fenêtre. Le ciel était souvent bleu, et le soleil brillait doucement. Le week-end, mes amis et moi allions jouer dans la forêt. Nous courions, nous criions, et nous ramassions des feuilles. Parfois, ma sœur venait avec nous, mais elle restait souvent à la maison avec notre mère.",
+        "Le soir, nous étions fatigués, mais contents. Papa nous racontait une histoire avant de dormir. C’était une vie simple, mais très heureuse."
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-45446b6d": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "j'étais",
+        "tu étais",
+        "il était",
+        "elle était",
+        "nous étions",
+        "vous étiez",
+        "ils étaient",
+        "elles étaient"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-1107ede5": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "Je –ais",
+        "tu –ais",
+        "il –ait",
+        "elle –ait",
+        "nous –ions",
+        "vous –iez",
+        "ils –aient",
+        "elles –aient"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-bcea2dc7": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "j’habitais",
+        "tu habitais",
+        "il habitait",
+        "nous habitions",
+        "vous habitiez",
+        "ils habitaient"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-2e2c7b83": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je finissais",
+        "tu finissais",
+        "il finissait",
+        "nous finissions",
+        "vous finissiez",
+        "ils finissaient"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-8e07eb27": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je faisais",
+        "tu faisais",
+        "il faisait",
+        "nous faisions",
+        "vous faisiez",
+        "ils faisaient"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-a4063c49": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "avoir",
+        "eu",
+        "être",
+        "été",
+        "faire",
+        "fait",
+        "dire",
+        "dit",
+        "voir",
+        "vu",
+        "prendre",
+        "pris",
+        "mettre",
+        "mis",
+        "lire",
+        "lu",
+        "écrire",
+        "écrit",
+        "ouvrir",
+        "ouvert",
+        "offrir",
+        "offert",
+        "pouvoir",
+        "pu",
+        "vouloir",
+        "voulu",
+        "devoir",
+        "dû",
+        "savoir",
+        "su",
+        "connaître",
+        "connu",
+        "boire",
+        "bu",
+        "vivre",
+        "vécu",
+        "recevoir",
+        "reçu",
+        "courir",
+        "couru",
+        "tenir",
+        "tenu",
+        "venir",
+        "venu",
+        "descendre",
+        "descendu"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-4de325e2": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "un / une",
+        "premier / première",
+        "deux",
+        "deuxième",
+        "trois",
+        "troisième",
+        "quatre",
+        "quatrième",
+        "cinq",
+        "cinquième",
+        "six",
+        "sixième",
+        "sept",
+        "septième",
+        "huit",
+        "huitième",
+        "neuf",
+        "neuvième",
+        "dix",
+        "dixième",
+        "onze",
+        "onzième",
+        "douze",
+        "douzième",
+        "vingt",
+        "vingtième",
+        "vingt et un",
+        "vingt et unième",
+        "trente",
+        "trentième",
+        "trente et un",
+        "trente et unième",
+        "quatre-vingts",
+        "quatre-vingtième",
+        "quatre-vingt-un",
+        "quatre-vingt-unième",
+        "cent",
+        "centième",
+        "cent un",
+        "cent unième"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-fd7fb795": {
+    "plan": {
+      "pause": 300,
+      "rate": 0.88,
+      "segments": [
+        "Hier matin, j’étais en train de préparer mon petit-déjeuner quand j’ai réalisé que j’avais besoin de pain. Il ne me restait qu’un quart de baguette. Alors, je suis sorti acheter du pain frais. En chemin, j’ai vu un tiers des magasins encore fermés. Il était huit heures et demie, soit huit virgule cinq heures. Devant la boulangerie, trois quarts des clients faisaient déjà la queue. J’ai décidé de faire attention à l’heure la prochaine fois. De retour à la maison, j’ai commencé à travailler. Je me suis mis à rédiger un rapport pour mon chef. C’était le quatrième rapport de la semaine ! J’avais l’habitude de travailler vite, mais cette fois, j’étais obligé de prendre mon temps, car les données étaient complexes.",
+        "J’ai aussi dû m’occuper de la cuisine, parce que mon frère n’était pas là. J’ai utilisé deux cinquièmes des légumes du frigo pour préparer une soupe. Elle contenait exactement zéro virgule sept litre d’eau.",
+        "L’après-midi, j’ai lu le vingt et unième chapitre d’un roman que j’adore. C’est le trois centième livre de ma collection ! Plus tard, j’ai eu envie de me reposer un peu, alors j’ai fait une sieste.",
+        "Le soir, avant de dormir, j’ai relu mon agenda pour demain. Je dois prendre soin de moi, car les jours suivants seront chargés."
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-5cce4ec5": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "un sur deux",
+        "un sur trois",
+        "trois sur quatre",
+        "deux sur cinq",
+        "quatre sur sept",
+        "dix-huit sur vingt"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-fbd0c886": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "un demi",
+        "un tiers",
+        "un quart",
+        "trois quarts",
+        "deux cinquièmes",
+        "quatre septièmes",
+        "deux et demi",
+        "un et trois quarts"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-1586309f": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "5 → un virgule cinq",
+        "01 → zéro virgule zéro un"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-8e816da6": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "chaque +",
+        "chaque participant",
+        "chacun / chacune",
+        "quelques / plusieurs +",
+        "quelques questions / plusieurs solutions",
+        "tout / toute / tous / toutes",
+        "tout le groupe / toutes les réponses"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-ed42756b": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "Plus-que-parfait aussi",
+        "autant de",
+        "Julie est aussi belle que Miu"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-10f19aaf": {
+    "plan": {
+      "pause": 300,
+      "rate": 0.88,
+      "segments": [
+        "Hier matin, quand je suis arrivé à la gare, le train était déjà parti. J’avais oublié de préparer mon sac la veille, alors j’ai quitté la maison en retard. Sur le chemin, j’ai croisé un ami d’enfance et nous avons parlé un peu de nos familles. Comme j’avais pris mon ordinateur portable, j’ai décidé d’attendre dans un café au coin de la rue. En entrant, je me suis rappelé que j’avais peur d’oublier un document important pour ma réunion. J’ai vérifié rapidement mon sac et, rassuré, j’ai commandé un café. J’ai profité de ce moment pour répondre à mes e-mails.",
+        "Quand le train suivant est arrivé, je me suis assis près de la fenêtre en pensant à mes prochains projets, et je me suis rappelé qu’il fallait toujours préparer mes affaires la veille pour éviter ce genre de problème."
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-75273327": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "me",
+        "nous",
+        "te",
+        "vous",
+        "le",
+        "la",
+        "les"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-df479bca": {
+    "plan": {
+      "pause": 300,
+      "rate": 0.88,
+      "segments": [
+        "Hier soir, Julien est rentré tard à la maison. Dans le bus, il avait rencontré son ami Paul et il lui avait raconté sa journée fatigante. Sur le chemin, il a aussi donné un coup de fil à sa mère pour la prévenir qu’il arriverait plus tard.",
+        "En arrivant, il a trouvé sa sœur dans la cuisine. Elle préparait un gâteau au chocolat et elle le lui a offert avec un grand sourire. Julien était ému, car il adore les gâteaux faits maison.",
+        "Un peu plus tard, leur mère est rentrée aussi. Elle avait acheté un nouveau livre et elle le leur a montré immédiatement. Les enfants étaient contents et ils l’ont feuilleté ensemble au salon. Pendant ce temps, le père de Julien a reçu un appel de son frère à l’étranger : il lui parlait souvent, surtout quand il voulait lui demander des nouvelles de la famille.",
+        "Finalement, toute la famille s’est réunie autour de la table. La sœur de Julien a posé le gâteau devant lui, et sa mère le lui a coupé en petites parts. Tout le monde a partagé ce moment, en parlant de leurs projets pour le week-end et en riant de bon cœur."
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-d6dd05a0": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "raconter qc à qn",
+        "le lui raconter",
+        "offrir qc à qn",
+        "le lui offrir",
+        "montrer qc à qn",
+        "le leur montrer",
+        "demander des nouvelles à qn",
+        "lui demander des nouvelles",
+        "feuilleter ensemble",
+        "immédiatement",
+        "de bon cœur",
+        "dans la cuisine",
+        "autour de la table",
+        "de leurs projets pour le week-end"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-e0d4b2a5": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "me",
+        "nous",
+        "te",
+        "vous",
+        "lui",
+        "leur"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-7ecb15a1": {
+    "plan": {
+      "pause": 300,
+      "rate": 0.88,
+      "segments": [
+        "Hier après-midi, Paul attendait son train. Il était près de la gare, mais il n’aimait pas trop en être proche à cause du bruit. Il avait apporté un livre et il s’en est servi pour passer le temps. En attendant, il a commencé à réfléchir à son voyage : il y a réfléchi longtemps, sans trouver de réponse claire. Pour se distraire, il a pris son téléphone et il a joué à un petit jeu. Il y a joué quelques minutes seulement, car son train allait bientôt arriver."
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-863d579c": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "Les enfants réfléchissent aux projets",
+        "Les enfants y réfléchissent"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-ff6ea619": {
+    "plan": {
+      "pause": 300,
+      "rate": 0.88,
+      "segments": [
+        "Une nouvelle salle a été ouverte dans notre quartier. Les travaux ont été financés par la ville. Chaque semaine, des ateliers y sont proposés aux habitants. Les inscriptions sont prises en ligne et les places sont attribuées dans l’ordre des demandes. Le programme du mois prochain sera publié vendredi. On annoncera aussi les horaires à l’accueil."
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-52c09cab": {
+    "plan": {
+      "pause": 300,
+      "rate": 0.88,
+      "segments": [
+        "L’année dernière, j’ai rencontré un professeur qui m’a beaucoup encouragé à développer mes talents. Les conseils qu’il m’a donnés m’ont aidé à gagner confiance en moi. Un jour, il m’a parlé d’un concours national, auquel ses anciens élèves participaient souvent. La ville où le concours se déroulait était Lyon, une ville dont j’avais toujours rêvé de découvrir les rues et la gastronomie.",
+        "Quand je suis arrivé là-bas, j’ai rencontré plusieurs candidats parmi lesquels se trouvait une étudiante très brillante. Elle m’a présenté une méthode originale, grâce à laquelle j’ai pu améliorer mon projet au dernier moment.",
+        "Finalement, je n’ai pas gagné le premier prix, mais j’ai reçu une distinction honorable, ce qui a rendu mon professeur très fier. C’est l’expérience pour laquelle je continue aujourd’hui à travailler dur, convaincu que chaque échec peut devenir une source de motivation."
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-fff7629c": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "rencontrer un professeur",
+        "encourager qn à faire qch",
+        "développer ses talents",
+        "donner des conseils à qn",
+        "aider qn à faire qch",
+        "parler de qch à qn",
+        "participer à qch",
+        "rêver de faire qch",
+        "se trouver",
+        "améliorer son projet",
+        "gagner le premier prix",
+        "recevoir une distinction honorable",
+        "rendre qn +",
+        "continuer à faire qch",
+        "travailler dur",
+        "être convaincu que…",
+        "devenir une source de motivation"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-dcf6cf16": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "un candidat / des candidats",
+        "une étudiante",
+        "un concours national",
+        "une expérience",
+        "un projet"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-f28b5961": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "une distinction honorable",
+        "un talent",
+        "des conseils"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-c618ebcf": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "une méthode",
+        "la fierté",
+        "une source de motivation",
+        "un échec",
+        "une ville"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-26d20a9a": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "des rues",
+        "la gastronomie",
+        "un moment",
+        "la raison"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-974dca37": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "parce que / puisque +",
+        "à cause de / grâce à +",
+        "donc / c’est pourquoi / par conséquent"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-7356956a": {
+    "plan": {
+      "pause": 300,
+      "rate": 0.88,
+      "segments": [
+        "Notre association souhaite ouvrir un atelier de cuisine parce que plusieurs habitants veulent partager leurs recettes. Pourtant, la salle actuelle est trop petite. Nous avons donc demandé une autre salle. La mairie acceptera à condition que nous respections les horaires. Nous publierons un programme simple pour que chacun puisse choisir une activité. Même si le projet demande du temps, nous pensons qu’il créera de nouveaux liens."
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-650c68ec": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "avoir besoin de",
+        "ce dont j’ai besoin",
+        "parler de",
+        "ce dont il parle",
+        "rêver de",
+        "ce dont je rêve"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-327dcab2": {
+    "plan": {
+      "pause": 300,
+      "rate": 0.88,
+      "segments": [
+        "Hier soir, Paul m’a raconté ce qui lui était arrivé à l’université. Il avait présenté son projet devant la classe, ce que tout le monde attendait avec impatience. Cependant, il a oublié d’expliquer certains détails, ce dont il a eu un peu honte. Il pensait qu’après sa présentation, ses professeurs lui donneraient de bons conseils et qu’il recevrait des encouragements, mais finalement ils sont restés assez critiques. Il m’a dit : « Je croyais que ce serait plus facile, mais ce que j’ai découvert, c’est que convaincre les autres demande plus d’efforts que prévu. » avoir honte (de qch / de qn / de + infinitif) = / / to be ashamed (of)"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-fc413a04": {
+    "plan": {
+      "pause": 300,
+      "rate": 0.88,
+      "segments": [
+        "Samedi, notre association organisera une visite du quartier. Nous nous retrouverons devant la gare à neuf heures. Léa apportera les plans et Karim présentera les bâtiments historiques. S’il pleut, nous prendrons le bus. Après la visite, chacun pourra poser des questions. Quand nous reviendrons, nous préparerons ensemble le programme du mois suivant."
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-1d612903": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "être",
+        "ser-",
+        "avoir",
+        "aur-",
+        "aller",
+        "ir-",
+        "faire",
+        "fer-",
+        "venir",
+        "viendr-",
+        "voir",
+        "verr-",
+        "pouvoir",
+        "pourr-",
+        "vouloir",
+        "voudr-",
+        "devoir",
+        "devr-",
+        "savoir",
+        "saur-",
+        "falloir",
+        "faudr-"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-c20565e3": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je parlerais",
+        "tu parlerais",
+        "il parlerait",
+        "nous parlerions",
+        "vous parleriez",
+        "ils parleraient"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-84c64e0d": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je finirais",
+        "tu finirais",
+        "il finirait",
+        "nous finirions",
+        "vous finiriez",
+        "ils finiraient"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-d75e3c89": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "je serais",
+        "tu serais",
+        "il serait",
+        "nous serions",
+        "vous seriez",
+        "ils seraient"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-a1753c27": {
+    "plan": {
+      "pause": 300,
+      "rate": 0.88,
+      "segments": [
+        "Il y a dix ans, je pensais que ma vie serait très différente aujourd’hui. À cette époque, je croyais que je devrais travailler très dur pour réussir ma carrière. Je pensais aussi que je ferais des efforts chaque jour pour améliorer mes compétences et que je devrais apprendre à gérer mon temps. Mon ami m’avait dit qu’il tiendrait toujours sa promesse de m’accompagner, et que nous prendrions ensemble des décisions importantes. Je croyais que j’aurais envie de voyager pour découvrir de nouveaux horizons, mais que je devrais rester concentré sur mes objectifs professionnels.",
+        "Mais la réalité a changé. Finalement, certaines choses se sont passées autrement, et j’ai compris qu’il faut toujours s’adapter aux circonstances et saisir les opportunités quand elles se présentent."
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-d68da5ae": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "faire des efforts —",
+        "apprendre à gérer son temps —",
+        "un gérant",
+        "gérer",
+        "tenir une promesse —",
+        "prendre une décision —"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-0e067580": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "avoir envie de",
+        "rester concentré sur ses objectifs",
+        "s’adapter aux circonstances",
+        "saisir les opportunités"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-6c8174bd": {
+    "plan": {
+      "pause": 300,
+      "rate": 0.88,
+      "segments": [
+        "Lundi, Nora a appelé le centre de formation. Elle a expliqué qu’elle souhaitait suivre un cours du soir. L’employé lui a demandé si elle avait déjà étudié le français. Nora a répondu qu’elle avait suivi des cours l’année précédente. L’employé a précisé qu’un entretien serait organisé le lendemain. Il lui a aussi demandé à quelle heure elle serait disponible."
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-a2582086": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "si"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-dfb33ad0": {
+    "plan": {
+      "pause": 300,
+      "rate": 0.88,
+      "segments": [
+        "Demain, nous organiserons un pique-nique à la campagne, à condition que le temps soit agréable et que chacun apporte quelque chose à partager. Nous profiterons du plein air toute la journée, à moins que la pluie ne vienne gâcher nos plans. J’ai préparé plusieurs activités pour que les enfants restent occupés et que les adultes puissent discuter tranquillement. J’emporterai aussi des couvertures au cas où il ferait plus froid que prévu. Tout est prêt et tout le monde est enthousiaste, pourvu que la bonne humeur règne et que le soleil nous accompagne jusqu’au soir."
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-d3c5a348": {
+    "plan": {
+      "pause": 300,
+      "rate": 0.88,
+      "segments": [
+        "Pour réussir un projet important, il faut que chacun participe activement. Le directeur souhaite que nous parvenions à un accord avant la fin du mois. Il est nécessaire que tout le monde comprenne les objectifs communs, sinon nous risquons d’échouer. Marie espère que son équipe réussira à trouver une nouvelle stratégie. Quant à Paul, il craint que certains collègues n’écoutent pas assez les idées des autres. De mon côté, je voudrais que nous fassions preuve de plus de solidarité. À la fin de la réunion, tout le monde a compris qu’il fallait que nous travaillions ensemble.",
+        "Nous savons bien que, si chacun fait des efforts, nous pourrons parvenir à un résultat satisfaisant et atteindre nos objectifs, au lieu d’échouer à cause du manque de coopération."
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-f4d1c32f": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "boire : ils boivent",
+        "boiv-",
+        "nous buvons → buv-"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-559d3a82": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "prendre : ils prennent",
+        "prenn-",
+        "nous prenons → pren-"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-a69b51fd": {
+    "plan": {
+      "pause": 1000,
+      "rate": 0.78,
+      "segments": [
+        "que je / j’",
+        "sois",
+        "aie",
+        "que tu",
+        "aies",
+        "qu’il / elle / on",
+        "soit",
+        "ait",
+        "que nous",
+        "soyons",
+        "ayons",
+        "que vous",
+        "soyez",
+        "ayez",
+        "qu’ils / elles",
+        "soient",
+        "aient"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-e22e88b7": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "que je sois",
+        "que tu sois",
+        "qu’il soit",
+        "que nous soyons",
+        "que vous soyez",
+        "qu’ils soient"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-92766968": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "que j’aie",
+        "que tu aies",
+        "qu’il ait",
+        "que nous ayons",
+        "que vous ayez",
+        "qu’ils aient"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-c0c19f91": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "que j’aille",
+        "que tu ailles",
+        "qu’il aille",
+        "que nous allions",
+        "que vous alliez"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-c8e8eda9": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "que je fasse",
+        "que tu fasses",
+        "qu’il fasse",
+        "que nous fassions"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-58ec3561": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "que je puisse",
+        "que tu puisses",
+        "qu’il puisse",
+        "que nous puissions"
+      ]
+    },
+    "section": "basics"
+  },
+  "basics-f5acbb85": {
+    "plan": {
+      "pause": 1100,
+      "rate": 0.8,
+      "segments": [
+        "que je sache",
+        "que tu saches",
+        "qu’il sache",
+        "que nous sachions"
+      ]
+    },
+    "section": "basics"
+  }
+}

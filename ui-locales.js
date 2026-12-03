@@ -3302,3 +3302,5 @@ messages["录音加载失败，请检查网络后重试。"]={"en": "The recordi
 messages["加载较慢，请检查网络，或单独打开录音。"]={"en": "Loading is taking longer. Check your connection or open the recording separately.", "zh-TW": "加載较慢，请检查網络，或单独打開錄音。"};
 messages["请再次点击播放，或使用浏览器打开此页面。"]={"en": "Tap play again, or open this page in your browser.", "zh-TW": "请再次点击播放，或使用瀏覽器打開此頁面。"};
 messages["录音无法播放，请重试或单独打开。"]={"en": "The recording could not play. Retry or open it separately.", "zh-TW": "錄音无法播放，请重試或单独打開。"};
+
+// Hosted Read aloud release: portable audio files replace device speech for all current foundation groups.
