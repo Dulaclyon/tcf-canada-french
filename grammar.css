@@ -392,3 +392,13 @@
 .unit-practice-confirm p{margin:0 0 14px;line-height:1.75}
 .unit-practice-status{font-size:14px;color:#70585e;line-height:1.6}
 .unit-practice-status:empty{display:none}
+
+/* A comfortable reading measure and a clear title/audio/text hierarchy for Unit 9. */
+.lesson-passage.reading-layout-clean{max-width:64ch;margin:0 auto 36px}
+.reading-layout-clean .reading-passage-title{font-size:21px;line-height:1.5;font-weight:600;color:#4b2f34;margin:0 0 14px}
+.reading-layout-clean .lesson-original-audio{margin:0 0 24px}
+.reading-layout-clean .lesson-original-audio audio{display:block;width:100%;max-width:460px}
+.reading-layout-clean .article-typeset{font-size:17px;line-height:1.9;text-align:left;hyphens:none}
+.reading-layout-clean .article-paragraph{margin:0 0 1.25em}
+.reading-layout-clean .article-typeset .grammar-zh{font-size:.88em;color:#82777a}
+@media(max-width:600px){.reading-layout-clean .article-typeset{font-size:16px;line-height:1.85}.reading-layout-clean .reading-passage-title{font-size:19px}}

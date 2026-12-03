@@ -97,6 +97,15 @@ export function buildLessonFlow(material,candidates=[]){
   for(const section of result){const existing=['名词','动词'].includes(section.title)&&merged.find(s=>s.title===section.title);if(existing)existing.text+='\n'+section.text.replace(new RegExp('^'+section.title+'\\s*\\n'),'');else merged.push({...section});}
   result=merged;
  }
+ if(material.id==='lesson-09')for(const reading of readings){
+  if(reading.title==='复习短文1'){
+   reading.displayTitle='复习短文 1';
+   reading.displayText=reading.text.replace(/^复习短文1\s*\n/u,'').replace(/\s+(?=Je vois aussi|Quand le soir arrive)/gu,'\n\n');
+  }else if(reading.title==='复合过去时短文'){
+   reading.displayTitle='复合过去时短文';
+   reading.displayText=reading.text.replace(/\n(?=L’après-midi|Le soir|Enfin)/gu,'\n\n');
+  }
+ }
  return {grammar:result,readings};
 }
 

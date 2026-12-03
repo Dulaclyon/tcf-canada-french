@@ -3286,3 +3286,7 @@ messages['取消']={en:'Cancel','zh-TW':'取消'};
 // Unit 9 human audio release: two teacher recordings replace synthesized passage playback.
 messages['复习短文1朗读']={en:'Review passage 1 · teacher recording','zh-TW':'複習短文1朗讀'};
 messages['复合过去时短文朗读']={en:'Passé composé passage · teacher recording','zh-TW':'複合過去時短文朗讀'};
+
+// Unit 9 reading layout release: separate heading, comfortable typography and paragraph spacing.
+messages['复习短文 1']={en:'Review passage 1','zh-TW':'複習短文 1'};
+messages['复合过去时短文']={en:'Passé composé passage','zh-TW':'複合過去時短文'};

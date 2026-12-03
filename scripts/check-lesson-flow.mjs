@@ -34,3 +34,10 @@ const dates=fourth.grammar.find(s=>s.title==='日期与星期');assert(dates,'Un
 for(const word of ['Quel jour sommes-nous','Quelle date sommes-nous','lundi','mardi','mercredi','jeudi','vendredi','samedi','dimanche','janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'])assert(dates.text.includes(word),'Unit 4 missing date source: '+word);
 assert(!fourth.grammar.find(s=>s.title==='数字').text.includes('janvier'),'Keep source dates separate from numbers');
 assert(fourth.grammar.find(s=>s.title==='天气').text.includes('il pleut'));
+
+const unitNine=buildLessonFlow(materials.find(m=>m.id==='lesson-09'));
+const review=unitNine.readings.find(r=>r.title==='复习短文1');
+assert.equal(review.displayTitle,'复习短文 1');
+assert(review.displayText.startsWith('Le matin,'));
+assert.equal(review.displayText.split('\n\n').length,3);
+assert.equal(compact(review.displayText),compact(review.text.replace(/^复习短文1\s*\n/u,'')),'Reading layout keeps all original wording and glosses');

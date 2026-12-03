@@ -210,8 +210,8 @@ function lessonReadingHTML(readings, originalAudio='', lesson) {
   if (!readings.length) return '';
   const passages = readings.map(reading => {
     const audio = originalLessonAudio(lesson, reading.title);
-    return `<article class="lesson-passage"${audio || originalAudio ? ' data-original-audio' : ''}>
-      ${audio}${reading.sentencePairs?.length?`<div class="beginner-reading"><h3 data-ui-label>零基础入门短文</h3>${reading.sentencePairs.map(pair=>`<div class="beginner-reading-line"><p class="article-paragraph" lang="fr">${esc(pair.fr)}</p><p class="grammar-translation" lang="zh-CN">${esc(pair.zh)}</p></div>`).join('')}</div>`:`<div class="courseware-text" lang="fr">${renderArticle(reading.text)}</div>`}${reading.glossary?.length ? `<section class="article-notes"><h3>词汇解释</h3><dl class="lesson-vocabulary">${reading.glossary.map(item=>`<div><dt lang="fr">${esc(item.fr)}</dt><dd lang="zh-CN">${esc(item.zh)}</dd></div>`).join('')}</dl></section>` : ''}</article>`;
+    return `<article class="lesson-passage${reading.displayTitle?' reading-layout-clean':''}"${audio || originalAudio ? ' data-original-audio' : ''}>
+      ${reading.displayTitle?`<h3 class="reading-passage-title" data-ui-label>${esc(reading.displayTitle)}</h3>`:''}${audio}${reading.sentencePairs?.length?`<div class="beginner-reading"><h3 data-ui-label>零基础入门短文</h3>${reading.sentencePairs.map(pair=>`<div class="beginner-reading-line"><p class="article-paragraph" lang="fr">${esc(pair.fr)}</p><p class="grammar-translation" lang="zh-CN">${esc(pair.zh)}</p></div>`).join('')}</div>`:`<div class="courseware-text" lang="fr">${renderArticle(reading.displayText||reading.text)}</div>`}${reading.glossary?.length ? `<section class="article-notes"><h3>词汇解释</h3><dl class="lesson-vocabulary">${reading.glossary.map(item=>`<div><dt lang="fr">${esc(item.fr)}</dt><dd lang="zh-CN">${esc(item.zh)}</dd></div>`).join('')}</dl></section>` : ''}</article>`;
   }).join('');
   return `<section class="lesson-stage" id="lesson-reading"><h2>课文</h2>${originalAudio}${passages}</section>`;
 }
