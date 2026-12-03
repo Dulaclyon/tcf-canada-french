@@ -1,3 +1,4 @@
+import {mountAudioPlayback} from './audio-playback.js';
 import {unitPracticeStatus,resetUnitPractice} from './unit-practice-reset.js';
 import {vocabularyLines} from './vocabulary-audio.js';
 import {unitRoute,unitMaterialId} from './unit-routes.js';
@@ -100,6 +101,8 @@ function ruleSummary(rules) {
 function topicLabel(title){const aliases={'Pouvoir 能，能够':'pouvoir（能够）','Vouloir 想要 ，愿意 =':'vouloir（想要）','Préposition':'介词','Prépositions (介词)':'介词','Quantité (数量表达)':'数量表达','Négation (否定表达)':'否定表达','Verbes (动词及变位)':'动词及变位','Se + Verbe (代动词)':'代动词',phonics:'发音'};return aliases[title]||title.replace(/^\d+\.\s*/u,'').replace(/\s*=\s*$/u,'').trim();}
 function topicHeading(title,index,total){return `<header class="topic-heading"><span class="topic-number">${String(index).padStart(2,'0')}</span><div><p class="topic-position" data-topic-label>知识点 ${index} / ${total}</p><h2 data-topic-label>${esc(topicLabel(title))}</h2></div></header>`;}
 let activeReadingButton,readingTimer,readingGeneration=0;
+window.speechSynthesis?.getVoices();
+window.speechSynthesis?.addEventListener('voiceschanged',()=>window.speechSynthesis.getVoices());
 function stopReading() {
   clearTimeout(readingTimer);readingGeneration++;
   document.querySelectorAll('audio').forEach(audio=>audio.pause());
@@ -110,6 +113,7 @@ function stopReading() {
 }
 
 function addReadingAudio(root) {
+  mountAudioPlayback(root,{translate:t});
   // Keep full human recordings and exact per-group examples independently available.
   const passages = [...root.querySelectorAll('.lesson-passage:not([data-original-audio])')].map(passage => ({
     container: passage,
@@ -177,7 +181,7 @@ function addReadingAudio(root) {
       const french = voices.filter(voice => /^fr[-_]FR$/i.test(voice.lang));
       const preferred = french.length ? french : voices;
       const voice = preferred.find(v => /premium|enhanced|natural|增强|优质/i.test(v.name)) ?? preferred[0];
-      if (!voice && engine.getVoices().length) return toast('设备还没有法语语音。');
+      if(engine.paused)engine.resume();
       const {segments,rate,pause}=speechPlan(lines,{conjugation:isConjugation,pronunciation:isPronunciation});
       const generation=readingGeneration;
       activeReadingButton = button;

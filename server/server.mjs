@@ -1,3 +1,4 @@
+import {audioRange} from './audio-range.mjs';
 import {accessExpiry,validAccessMonths} from './access-expiry.mjs';
 import {questionLevels} from './question-levels.mjs';
 import {LISTENING_MEMORY_KEY,validListeningMemory} from '../listening-memory-model.js';
@@ -186,7 +187,7 @@ const server=http.createServer(async(req,res)=>{
 
  const file=path.resolve(root,name);if(!file.startsWith(root+path.sep))return send(404,'');const info=await stat(file);if(!info.isFile())return send(404,'');const content=await readFile(file);
  // Private files are never cached; range support keeps original audio seekable.
- let start=0,end=content.length-1,status=200;const range=/^bytes=(\d+)-(\d*)$/.exec(req.headers.range||'');if(range){start=Number(range[1]);end=range[2]?Math.min(end,Number(range[2])):end;if(start>end||start>=content.length)return send(416,'',{'Content-Range':`bytes */${content.length}`});status=206;}
+ const {start,end,status}=audioRange(req.headers.range,content.length);if(status===416)return send(416,'',{'Content-Range':`bytes */${content.length}`});const range=status===206;
  res.writeHead(status,{'Content-Type':types[path.extname(file)]||'application/octet-stream','Cache-Control':'no-store','X-Content-Type-Options':'nosniff','Accept-Ranges':'bytes','Content-Length':end-start+1,...(range?{'Content-Range':`bytes ${start}-${end}/${content.length}`}:{})});res.end(req.method==='HEAD'?undefined:content.subarray(start,end+1));
  }catch(e){send(e.code==='ENOENT'?404:400,{error:e.code==='ENOENT'?'页面不存在':'请求无法处理'});}
 });

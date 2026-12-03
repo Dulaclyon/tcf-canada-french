@@ -129,3 +129,9 @@ html[lang="en"] .section-locked::after{content:"Locked"}html[lang="zh-Hant-TW"] 
 .beginner-reading{margin:20px 0}.beginner-reading-line{padding:14px 0;border-bottom:1px solid #e8ebef}.beginner-reading-line:last-child{border-bottom:0}.beginner-reading-line p[lang=fr]{font-size:20px;line-height:1.6;color:#303744;margin:0 0 5px}.beginner-reading-line .grammar-translation{font-size:14px;line-height:1.6;color:#77808b;margin:0}
 
 .calendar-part+.calendar-part{margin-top:36px;padding-top:30px;border-top:1px solid #dfe4ea}.calendar-part>h3{font-size:21px;color:#742438;margin-bottom:16px}.calendar-part .calendar-question{font-size:22px;line-height:1.6;font-weight:600;color:#303744;margin-bottom:6px}.calendar-part>p{line-height:1.8}.calendar-recording{margin:20px 0 24px}.calendar-recording figcaption{font-size:13px;color:#76808c;margin-bottom:8px}.calendar-recording audio{display:block;width:100%;max-width:460px}
+
+.audio-touch-controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0 16px}
+.audio-touch-play{display:none;min-height:44px;padding:9px 18px;font-size:15px;touch-action:manipulation}
+.audio-playback-status{font-size:13px;color:#76565f;line-height:1.5}
+.audio-touch-controls a[hidden]{display:none}
+@media(pointer:coarse),(max-width:760px){.audio-touch-play{display:inline-flex;align-items:center;justify-content:center}audio{max-width:100%;min-height:44px;touch-action:manipulation}}

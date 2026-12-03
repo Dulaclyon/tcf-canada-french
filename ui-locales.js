@@ -3290,3 +3290,15 @@ messages['复合过去时短文朗读']={en:'Passé composé passage · teacher 
 // Unit 9 reading layout release: separate heading, comfortable typography and paragraph spacing.
 messages['复习短文 1']={en:'Review passage 1','zh-TW':'複習短文 1'};
 messages['复合过去时短文']={en:'Passé composé passage','zh-TW':'複合過去時短文'};
+
+// Mobile audio release: direct tap playback, loading feedback, retry and range handling.
+messages["播放录音"]={"en": "Play recording", "zh-TW": "播放錄音"};
+messages["暂停录音"]={"en": "Pause recording", "zh-TW": "暂停錄音"};
+messages["重试播放"]={"en": "Retry playback", "zh-TW": "重試播放"};
+messages["单独打开录音"]={"en": "Open recording separately", "zh-TW": "单独打開錄音"};
+messages["正在加载录音…"]={"en": "Loading recording…", "zh-TW": "正在加載錄音…"};
+messages["录音无法加载，请重试或单独打开。"]={"en": "The recording could not load. Retry or open it separately.", "zh-TW": "錄音无法加載，请重試或单独打開。"};
+messages["录音加载失败，请检查网络后重试。"]={"en": "The recording failed to load. Check your connection and retry.", "zh-TW": "錄音加載失败，请检查網络后重試。"};
+messages["加载较慢，请检查网络，或单独打开录音。"]={"en": "Loading is taking longer. Check your connection or open the recording separately.", "zh-TW": "加載较慢，请检查網络，或单独打開錄音。"};
+messages["请再次点击播放，或使用浏览器打开此页面。"]={"en": "Tap play again, or open this page in your browser.", "zh-TW": "请再次点击播放，或使用瀏覽器打開此頁面。"};
+messages["录音无法播放，请重试或单独打开。"]={"en": "The recording could not play. Retry or open it separately.", "zh-TW": "錄音无法播放，请重試或单独打開。"};
